@@ -21,6 +21,50 @@ int sum(int a) {
    return ret;
 }
 ```
+- 1次元BITクラス
+``` c++
+template<class T, int SIZE> class BIT {
+
+   public:
+      T bit[SIZE];
+      void init(T a) {
+         for (int i = 0; i < SIZE; i++) {
+            bit[i] = a;
+         }
+      }
+      // 1-indexed 
+      void add(int a, int w) {
+         for (int x = a; x <= SIZE; x += x & -x) bit[x] += w;
+      }
+      
+      // [1, a], 1-indexed
+      T sum(int a) {
+         T ret = 0;
+         for (int x = a; x > 0; x -= x & -x) ret += bit[x];
+         return ret;
+      }
+
+      // [a, b), 1-indexed
+      T sum(int a, int b) {
+         return sum(b - 1) - sum(a - 1);
+      }
+
+      // get k-th number with binary search, k: 0-indexed
+      int getk(T k) {
+         k++;
+         T ret = 0;
+         int N = 1;
+         while (N < SIZE) N *= 2;
+         for (int i = N / 2; i > 0; i /= 2) {
+            if (ret + i < SIZE && bit[ret + i] < k) {
+               k = k - bit[ret + i];
+               ret = ret + i;
+            }
+         }
+         return ret + 1;
+      }
+};
+```
 - 2次元BIT
 ``` c++
 int N;
