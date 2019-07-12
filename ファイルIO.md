@@ -1,3 +1,8 @@
+- Canvasを単一ページPDFで保存する
+``` c++
+c->SaveAs("output.pdf");
+```
+
 - Canvasを複数ページPDFで保存する
 ``` c++
 c1->Print("output.pdf" + "[", "pdf");
