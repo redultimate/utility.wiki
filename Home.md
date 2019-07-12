@@ -7,7 +7,7 @@
 - [計算用関数](計算用関数)
 - [フィッティング用関数](フィッテング用関数)
 - データ構造
-    - [Binary Indexed Tree](Binary Indexed Tree)
+    - [BIT](BIT)
 - アルゴリズム
 ## ROOT
 - [ヒストグラム](ヒストグラム)
