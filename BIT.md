@@ -87,7 +87,6 @@ int sum(int a, int b) {
 }
 ```
 # 注意
-- sum2つのvalidationがまだ.
 
 # 使用例
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
@@ -111,6 +110,29 @@ int main() {
          int ans = bit.getk(x - 1);
          cout << ans << endl;
          bit.add(ans, -1);
+      }
+   }
+   return 0;
+}
+```
+## [AOJ DSL_2_B Range Sum Query](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_B&lang=jp)
+- 1次元BITクラスを使用.
+- **sum確認済み**
+``` c++
+int main() {
+   int N, Q;
+   cin >> N >> Q;
+   BIT<int, 100000> bit;
+   bit.init(0);
+   for (int q = 0; q < Q; q++) {
+      int c, x, y;
+      cin >> c >> x >> y;
+      if (c == 0) {
+         bit.add(x, y);
+      }
+      else {
+         int ans = bit.sum(x, y);
+         cout << ans << endl;
       }
    }
    return 0;
