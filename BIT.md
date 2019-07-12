@@ -46,7 +46,7 @@ template<class T, int SIZE> class BIT {
 
       // [a, b), 1-indexed
       T sum(int a, int b) {
-         return sum(b - 1) - sum(a - 1);
+         return sum(b) - sum(a - 1);
       }
 
       // get k-th number with binary search, k: 0-indexed
