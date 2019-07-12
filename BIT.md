@@ -92,6 +92,7 @@ int sum(int a, int b) {
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
 - 1次元BITクラスを使用.
 - 追加とk番目の要素を答える問題で, BIT+二分探索をクラスに追加した.
+- **k番目要素のメンバー関数確認済み**
 ``` c++
 int main() {
    int Q;
