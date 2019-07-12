@@ -2,7 +2,9 @@
 ``` c++
 c1->Print("output.pdf" + "[", "pdf");
 c1->Print("output.pdf", "pdf");
+...
 ci->Print("output.pdf", "pdf");
+...
 cn->Print("output.pdf", "pdf");
 cn->Print("output.pdf" + "]", "pdf");
 ```
