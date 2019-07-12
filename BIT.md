@@ -7,20 +7,6 @@
 # 計算量
 - O(logn)
 # 実装例
-- 1次元BITコア
-    - 添字は1から!
-``` c++
-int N;
-int bit[1000010];
-void add(int a, int w) {
-   for (int x = a; x <= N; x += x & -x) bit[x] += w;
-}
-int sum(int a) {
-   int ret = 0;
-   for (int x = a; x > 0; x -= x & -x) ret += bit[x];
-   return ret;
-}
-```
 - 1次元BITクラス
 ``` c++
 template<class T, int SIZE> class BIT {
@@ -87,7 +73,7 @@ int sum(int a, int b) {
 }
 ```
 # 注意
-
+- 添字は1から!
 # 使用例
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
 - 1次元BITクラスを使用.
