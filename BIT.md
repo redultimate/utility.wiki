@@ -91,7 +91,7 @@ int sum(int a, int b) {
 # 使用例
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
 - 1次元BITクラスを使用.
-- 追加とk番目の要素を答える問題で, BIT+二分探索をクラスに追加した.
+- 追加とk番目に小さい要素を答える問題で, BIT+二分探索をクラスに追加した.
 - **getk確認済み**
 ``` c++
 int main() {
