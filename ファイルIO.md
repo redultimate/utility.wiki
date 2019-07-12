@@ -1,3 +1,13 @@
+# Input
+- rootファイルからヒストグラムを呼んでくる.
+    - SetDirectory(0)すればfileをcloseした後でもhが使える.
+``` c++
+TFile* file = new TFile("input.root");
+TH1F* h = (TH1F*)file->Get("h");
+h->SetDirectory(0);
+// file->Close();
+```
+# Output
 - Canvasを単一ページPDFで保存する
 ``` c++
 c->SaveAs("output.pdf");
