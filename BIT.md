@@ -89,7 +89,29 @@ int sum(int a, int b) {
 # 注意
 
 # 使った問題
+## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
+``` c++
+int main() {
+   int Q;
+   cin >> Q;
 
+   BIT<int, 200000> bit;
+   bit.init(0);
+   for (int q = 0; q < Q; q++) {
+      int t, x;
+      cin >> t >> x;
+      if (t == 1) {
+         bit.add(x, 1);
+      }
+      else {
+         int ans = bit.getk(x - 1);
+         cout << ans << endl;
+         bit.add(ans, -1);
+      }
+   }
+   return 0;
+}
+```
 # 参考資料
 - [保坂さんのスライド](http://hos.ac/slides/20140319_bit.pdf)
 - [k 番目の値を高速に取り出せるデータ構造のまとめ - BIT上二分探索や平衡二分探索木など](https://qiita.com/drken/items/1b7e6e459c24a83bb7fd)
