@@ -17,7 +17,7 @@ void add(int a, int w) {
 }
 int sum(int a) {
    int ret = 0;
-for (int x = a; x > 0; x -= x & -x) ret += bit[x];
+   for (int x = a; x > 0; x -= x & -x) ret += bit[x];
    return ret;
 }
 ```
