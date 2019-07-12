@@ -48,3 +48,4 @@ int sum(int a, int b) {
 
 # 参考資料
 - [保坂さんのスライド](http://hos.ac/slides/20140319_bit.pdf)
+- [k 番目の値を高速に取り出せるデータ構造のまとめ - BIT上二分探索や平衡二分探索木など](https://qiita.com/drken/items/1b7e6e459c24a83bb7fd)
