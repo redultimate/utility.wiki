@@ -87,6 +87,7 @@ int sum(int a, int b) {
 }
 ```
 # 注意
+- sum2つのvalidationがまだ.
 
 # 使用例
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
