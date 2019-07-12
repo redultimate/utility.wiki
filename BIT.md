@@ -92,6 +92,7 @@ int sum(int a, int b) {
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
 - 1次元BITクラスを使用.
 - 追加とk番目に小さい要素を答える問題で, BIT+二分探索をクラスに追加した.
+- 和ではないので, add(x, y)ではなくadd(x, 1)とする. 削除はadd(x, -1).
 - **getk確認済み**
 ``` c++
 int main() {
