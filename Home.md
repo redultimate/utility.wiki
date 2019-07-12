@@ -21,4 +21,4 @@
 ## vim
 - [vimチートシート](vimチートシート)
 ## LaTex
-- [LaTexチートシート](LaTeXチートシート)
+- [LaTeXチートシート](LaTeXチートシート)
