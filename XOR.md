@@ -1,4 +1,6 @@
 # 概要
+- 排他的論理和
+# 性質
 - 実装は^を使えばそのままできる.
 - 元の数の和を超えない.
 - 任意の非負整数nについて
@@ -25,7 +27,7 @@ long long f(long long x) {
 # 使用例
 ## [AGC035A XOR Circle](https://atcoder.jp/contests/agc035/tasks/agc035_a)
 - 以下の2つの性質を使う.
-``` c++
+```
 n ^ n = 0
 n ^ 0 = n
 ```
