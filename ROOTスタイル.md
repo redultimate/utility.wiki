@@ -9,3 +9,7 @@
    gStyle->SetPadRightMargin(0.15);
    gStyle->SetStatStyle(0);
 ```
+- [FillStyle](https://root.cern.ch/doc/master/classTAttFill.html)
+    - よく使うのは3001と3005
+- [LineStyle](https://root.cern.ch/doc/master/classTAttLine.html)
+    - 点線は2
