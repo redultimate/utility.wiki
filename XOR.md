@@ -22,16 +22,18 @@ long long f(long long x) {
     - a, b, cがあった時, b^c = a^(a^b^c) = 0^b^c = b^cなので, aまでの累積XOR和とcまでの累積XOR和を足せば間の累積XOR和が求まる.
 # 注意
 # 使用例
-### [diverta E XOR Partitioning](https://atcoder.jp/contests/diverta2019/tasks/diverta2019_e)
-### [ABC121D XOR World](https://atcoder.jp/contests/abc121/tasks/abc121_d)
-- 初めて遭遇した.
-- 前から解法まとめておこうと思って後回しにしてたXORが出てしまった.
-- いくつか自力で性質気づいたけどよく分からなかったのでゴリ押しして通した.
-
-### [ABC117D XXOR](https://atcoder.jp/contests/abc117/tasks/abc117_d)
-### [ABC098D XOR Sum 2](https://atcoder.jp/contests/abc098/tasks/arc098_b)
+## [AGC035A XOR Circle](https://atcoder.jp/contests/agc035/tasks/agc035_a)
+- 以下の2つの性質を使う.
+``` c++
+n ^ n = 0
+n ^ 0 = n
+```
+## [diverta E XOR Partitioning](https://atcoder.jp/contests/diverta2019/tasks/diverta2019_e)
+## [ABC121D XOR World](https://atcoder.jp/contests/abc121/tasks/abc121_d)
+## [ABC117D XXOR](https://atcoder.jp/contests/abc117/tasks/abc117_d)
+## [ABC098D XOR Sum 2](https://atcoder.jp/contests/abc098/tasks/arc098_b)
 - 尺取り法とXOR和と加算和が等しいときについてのお話.
-### [ABC050D XOR Sum](https://atcoder.jp/contests/abc050/tasks/arc066_b)
+## [ABC050D XOR Sum](https://atcoder.jp/contests/abc050/tasks/arc066_b)
 # 参考資料
 - [競技プログラミングにおけるXORのTips](https://qiita.com/kuuso1/items/778acaa7011d98a3ff3a)
 - [ABC117Dの解説byけんちょん](http://drken1215.hatenablog.com/entry/2019/02/03/224200)
