@@ -30,7 +30,7 @@
 ## vim
 - [vimチートシート](vimチートシート)
 ## LaTex
-- [LaTeX関連ツール](LaTeX関連ツール)
 - [LaTeXチートシート](LaTeXチートシート)
+- [LaTeX関連ツール](LaTeX関連ツール)
 ## Git
 - [Gitチートシート](Gitチートシート)
