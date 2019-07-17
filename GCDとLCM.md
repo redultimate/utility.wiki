@@ -13,4 +13,6 @@ long long lcm (long long a, long long b) {
 ```
 # 注意
 # 使用例
+## [ABC070C](https://atcoder.jp/contests/abc070/tasks/abc070_c)
+- そのまま使うだけ.
 # 参考資料
