@@ -8,3 +8,14 @@ for (auto it = map.begin(); it != map.end(); it++)
 ```
 ==79077==ERROR: UndefinedBehaviorSanitizer: stack-overflow on address 0x7ffeea7ac4c8 (pc 0x000104c51067 bp 0x7ffeeafaf770 sp 0x7ffeea7ac0c0 T26485432)
 ```
+- assertの使い方
+    - assertは引数で与えられた条件式が, 真であれば何もせず, 偽の時にはエラーメッセージを表示して停止する.
+    - 特定の条件下でのみ動くコードを想定している時に, それを明示的に示すことでわかりやすくなり, かつ条件を満たさない時に停止するのでdebugしやすく予期せぬ挙動を防ぎやすい.
+    - assertはテストなので, 本番では消したい. 一括で消すには次のようにすればいい:
+``` c++
+#ifndef NDEBUG
+#define NDEBUG
+#endif
+#include <cassert>
+```
+```
