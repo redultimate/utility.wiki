@@ -18,3 +18,4 @@ for (auto it = map.begin(); it != map.end(); it++)
 #endif
 #include <cassert>
 ```
+   - ちなみに競技プログラミングでは
