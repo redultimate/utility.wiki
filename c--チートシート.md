@@ -19,4 +19,5 @@ for (auto it = map.begin(); it != map.end(); it++)
 #endif
 #include <cassert>
 ```
-   
+- 疑問
+    - TLEとかをassert使って検知できるか?
