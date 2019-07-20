@@ -20,4 +20,4 @@ for (auto it = map.begin(); it != map.end(); it++)
 #include <cassert>
 ```
 - 疑問
-    - TLEとかをassert使って検知できるか?
+    - TLEとかをassert使って検知できるか?(演算回数カウントを作っておいて10^9を超えたらassert出すとか).
