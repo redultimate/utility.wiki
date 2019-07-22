@@ -14,4 +14,4 @@
 - [LineStyle](https://root.cern.ch/doc/master/classTAttLine.html)
     - 点線は2
 - [MarkerStyle](https://root.cern.ch/doc/master/classTAttMarker.html)
-    - 黒丸は8, 白丸は20
+    - 黒丸は8, 白丸は4
