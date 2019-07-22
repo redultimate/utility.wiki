@@ -13,3 +13,5 @@
     - よく使うのは3001と3005
 - [LineStyle](https://root.cern.ch/doc/master/classTAttLine.html)
     - 点線は2
+- [MarkerStyle](https://root.cern.ch/doc/master/classTAttMarker.html)
+    - 黒丸は8, 白丸は20
