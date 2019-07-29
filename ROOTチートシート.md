@@ -9,7 +9,7 @@ TString safeName(TString name){
 ```
 
 - フォーマット指定子
-```
+``` c++
 %d : int , short
 %f : float
 %lf : double
