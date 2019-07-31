@@ -5,6 +5,7 @@ for (auto& it : map) //下と同じ
 for (auto it = map.begin(); it != map.end(); it++)
 ```
 - classの中にarray宣言しすぎると
+    - newしないで宣言しすぎるとあらかじめ確保されたメモリ領域を超えてしまう. 外で宣言するかnewで宣言するか. 外なら許容が広い. どれくらいのメモリ量なのかは知らない. 
 ```
 ==79077==ERROR: UndefinedBehaviorSanitizer: stack-overflow on address 0x7ffeea7ac4c8 (pc 0x000104c51067 bp 0x7ffeeafaf770 sp 0x7ffeea7ac0c0 T26485432)
 ```
