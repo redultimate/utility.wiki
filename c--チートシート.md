@@ -13,7 +13,7 @@ for (auto it = map.begin(); it != map.end(); it++)
 ``` c++
 memset(a, 0, sizeof(a));
 ```
-- Bに初期化するなら
+- 特定の値Bに初期化するなら
 ``` c++
 fill(a, a + N, b); // a[N]の場合
 fill(a[0], a[N], b); // a[N][M]の場合
