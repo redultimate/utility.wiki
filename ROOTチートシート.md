@@ -17,3 +17,9 @@ TString safeName(TString name){
 %s : char* , TString (文字列)
 %lld: Long64_t
 ```
+
+- colzのz軸を切れないようにする
+    - SetParRightMarginではうまくいかない.
+``` c++
+c1->cd(1)->SetRightMargin(0.1);
+```
