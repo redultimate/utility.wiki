@@ -46,7 +46,7 @@
 - [乱数生成](乱数生成)
 - [フィッティング用関数](フィッテング用関数)
 - [kinematics](kinematics)
-- [Tracking tools](Tracking tools)
+- [Tracking](Tracking)
 
 ## UNIX
 - [UNIXチートシート](UNIXチートシート)
