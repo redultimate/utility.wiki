@@ -1,7 +1,7 @@
 
 - いつも使っている設定
 ``` c++   
-   gStyle->SetOptStat(1111111);                                                                                                                                                                                                                                                                                      
+   gStyle->SetOptStat(1111111);
    gStyle->SetOptFit(1);
    gStyle->SetPalette(55);
    gStyle->SetGridWidth(0.1);
