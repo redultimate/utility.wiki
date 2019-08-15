@@ -14,3 +14,9 @@ v.erase(unique(v.begin(), v.end()), v.end());
 
 # string
 - ソート
+    - 普通にソートできる.
+    - [使用例](https://atcoder.jp/contests/abc137/submissions/6916161)
+``` c++
+string s;
+sort(s.begin(), s.end());
+```
