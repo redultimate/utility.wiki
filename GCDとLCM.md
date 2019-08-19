@@ -17,3 +17,4 @@ long long lcm (long long a, long long b) {
 ## [ABC070C](https://atcoder.jp/contests/abc070/tasks/abc070_c)
 - そのまま使うだけ.
 # 参考資料
+- [未移植](https://bitbucket.org/ult_nakao/pro_con/wiki/%E6%9C%80%E5%A4%A7%E5%85%AC%E7%B4%84%E6%95%B0%E3%81%A8%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0)
