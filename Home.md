@@ -21,7 +21,7 @@
     - [GCDとLCM](GCDとLCM)
     - [XOR](XOR)
     - [場合の数](場合の数)
-    - [素数](素数)
+    - [素数](https://bitbucket.org/ult_nakao/pro_con/wiki/%E7%B4%A0%E6%95%B0)
     - [N進数](https://bitbucket.org/ult_nakao/pro_con/wiki/N%E9%80%B2%E6%95%B0)
 - [グラフ](https://bitbucket.org/ult_nakao/pro_con/wiki/%E3%82%B0%E3%83%A9%E3%83%95%E5%95%8F%E9%A1%8C)
     - [最小全域木](最小全域木)
