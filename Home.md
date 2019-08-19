@@ -27,7 +27,7 @@
     - [最短経路](最短経路)
     - [最大クリーク](最大クリーク)
     - [閉路検知](https://github.com/redultimate/utility/wiki/%E6%B7%B1%E3%81%95%E5%84%AA%E5%85%88%E6%8E%A2%E7%B4%A2#arc037-b)
-- 木
+- [木](https://bitbucket.org/ult_nakao/pro_con/wiki/%E6%9C%A8)
     - [木に関する基本テクニック](木に関する基本テクニック)
         - 最小共通祖先, オイラーツアー, 2頂点間の距離
     - [トポロジカルソート](トポロジカルソート)
