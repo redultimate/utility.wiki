@@ -6,6 +6,8 @@
 - [データ構造とアルゴリズムの参考文献](データ構造とアルゴリズムの参考文献)
 
 ### データ構造
+- [スタックとキュー](https://bitbucket.org/ult_nakao/pro_con/wiki/%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E3%81%A8%E3%82%AD%E3%83%A5%E3%83%BC)
+- [ヒープ](https://bitbucket.org/ult_nakao/pro_con/wiki/%E3%83%92%E3%83%BC%E3%83%97)
 - [セグメント木](セグメント木)
 - [BIT](BIT)
 - [平衡二分探索木](平衡二分探索木)
