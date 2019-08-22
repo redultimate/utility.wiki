@@ -131,7 +131,7 @@ int main() {
 }
 ```
 
-## [反転数]
+## [AOJ ALDS1 5D 反転数](https://onlinejudge.u-aizu.ac.jp/courses/lesson/1/ALDS1/5/ALDS1_5_D)
 
 ``` c++
 int main() {   
