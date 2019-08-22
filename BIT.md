@@ -19,7 +19,7 @@ template<class T, int SIZE> class BIT {
          }
       }
       // 1-indexed 
-      void add(int a, int w) {
+      void add(int a, T w) {
          for (int x = a; x <= SIZE; x += x & -x) bit[x] += w;
       }
       
