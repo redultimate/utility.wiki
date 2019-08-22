@@ -9,11 +9,15 @@
 # 実装例
 - 1次元BITクラス
 ``` c++
-template<class T, int SIZE> class BIT {
+template<class T> class BIT {
 
    public:
-      T bit[SIZE];
-      void init(T a) {
+      vector<T> bit;
+      int SIZE;
+
+      void init(int N, T a) {
+         SIZE = N + 1;
+         bit.resize(SIZE);
          for (int i = 0; i < SIZE; i++) {
             bit[i] = a;
          }
@@ -82,12 +86,12 @@ int sum(int a, int b) {
 - 和ではないので, add(x, y)ではなくadd(x, 1)とする. 削除はadd(x, -1).
 - **getk確認済み**
 ``` c++
-int main() {
+int main() {   
    int Q;
    cin >> Q;
 
-   BIT<int, 200000> bit;
-   bit.init(0);
+   BIT<int> bit;
+   bit.init(200000, 0);
    for (int q = 0; q < Q; q++) {
       int t, x;
       cin >> t >> x;
