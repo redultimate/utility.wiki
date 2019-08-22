@@ -115,8 +115,8 @@ int main() {
 int main() {
    int N, Q;
    cin >> N >> Q;
-   BIT<int, 100000> bit;
-   bit.init(0);
+   BIT<int> bit;
+   bit.init(100000, 0);
    for (int q = 0; q < Q; q++) {
       int c, x, y;
       cin >> c >> x >> y;
@@ -132,7 +132,7 @@ int main() {
 }
 ```
 
-## [AOJ ALDS1 5D 反転数](https://onlinejudge.u-aizu.ac.jp/courses/lesson/1/ALDS1/5/ALDS1_5_D)
+## [AOJ ALDS1_5_D 反転数](https://onlinejudge.u-aizu.ac.jp/courses/lesson/1/ALDS1/5/ALDS1_5_D)
 - 1次元BITクラスを使用.
 - 単純な反転数に加えて, 要素数よりも取りうる数が大きいので, 座標圧縮っぽいことを前処理としてする必要がある.
 - 反転数の処理は, j番目の要素についてa[j]以下ですでに動かしたやつ以外の数を足しあげる. 「すでに動かしたやつの和」を考えながら更新していくのでBITを使うのが自然.
