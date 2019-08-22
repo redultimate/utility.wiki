@@ -78,6 +78,7 @@ int sum(int a, int b) {
 ```
 # 注意
 - 添字は1から!
+- それに伴って, 初期化時にSIZE = N + 1としている.
 - SIZEは2のべきにする必要はない.
 # 使用例
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
