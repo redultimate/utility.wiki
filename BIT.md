@@ -130,6 +130,41 @@ int main() {
    return 0;
 }
 ```
+
+## [反転数]
+
+``` c++
+int main() {   
+   int N;
+   cin >> N;
+   int A[N];
+   map<int, int> log; 
+   for (int i = 0; i < N; i++) {
+      cin >> A[i];
+      log[A[i]] = 1;
+   }
+   int num = 1;
+   for (auto& l : log) {
+      if(l.second == 0) continue;
+      l.second = num;
+      num++;
+   }
+   for (int i = 0; i < N; i++) {
+      A[i] = log[A[i]];
+   }
+   
+   BIT<int> bits;
+   bits.init(N, 0);
+   ll ans = 0;
+   for (int i = 0; i < N; i++) {
+      ans += i - bits.sum(A[i]);
+      bits.add(A[i], 1);
+   }
+   cout << ans << endl;
+   return 0;
+}
+```
+
 # 参考資料
 - [保坂さんのスライド](http://hos.ac/slides/20140319_bit.pdf)
 - [k 番目の値を高速に取り出せるデータ構造のまとめ - BIT上二分探索や平衡二分探索木など](https://qiita.com/drken/items/1b7e6e459c24a83bb7fd)
