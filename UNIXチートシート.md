@@ -6,3 +6,7 @@ find . -type f -name "*" | xargs grep 'keyword' -n
 ```
 ln -s あそこ ここ
 ```
+- ファイルサイズ一覧を大きい順に見やすい単位で表示する
+```
+du -sh * | sort -nr
+```
