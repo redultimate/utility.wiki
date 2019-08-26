@@ -1,5 +1,7 @@
 # 概要
 - Binary indexed tree
+- Fenwick Tree
+- Peter M. Fenwick, "A New Data Structure for Cumulative Frequency Tables" (1994)
 - 数列a1, ......, aNに対して次の2つの処理をO(logn)で実現するデータ構造
 1. 1からiまでの和を計算する.
 2. ある値を加算する.
