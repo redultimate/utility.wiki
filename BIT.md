@@ -170,6 +170,82 @@ int main() {
 }
 ```
 ## [ABC136F](https://atcoder.jp/contests/abc136/tasks/abc136_f)
+
+``` c++
+int main() {
+   int N;
+   cin >> N;
+   
+   int x[N], y[N];
+   vector<int> xs, ys;
+
+   for (int i = 0; i < N; i++) {
+      cin >> x[i] >> y[i];
+      xs.push_back(x[i]);
+      ys.push_back(y[i]);
+   }
+   sort(xs.begin(), xs.end());
+   xs.erase(unique(xs.begin(), xs.end()), xs.end());
+   sort(ys.begin(), ys.end());
+   ys.erase(unique(ys.begin(), ys.end()), ys.end());
+
+   for (int i = 0; i < N; i++) {
+      x[i] = lower_bound(xs.begin(), xs.end(), x[i]) - xs.begin();
+      x[i]++;
+      y[i] = lower_bound(ys.begin(), ys.end(), y[i]) - ys.begin();
+      y[i]++;
+   }
+   
+   BIT<int> bitL, bitR;
+   bitL.init(N + 1, 0);
+   bitR.init(N + 1, 0);
+   for (int i = 0; i < N; i++) {
+      bitR.add(y[i], 1);
+   }
+   int log[N];
+   for (int i = 0; i < N; i++) {
+      log[x[i] - 1] = i;
+   }
+   sort(x, x + N);
+
+   ll ans = 0;
+   for (int i = 0; i < N; i++) {
+      int y2 = y[log[x[i] - 1]];
+      bitR.add(y2, -1);
+      int LU = bitL.sum(y2 + 1, N);
+      int RU = bitR.sum(y2 + 1, N);
+      int LD = bitL.sum(1, y2 - 1);
+      int RD = bitR.sum(1, y2 - 1);
+      ll tmp;
+      tmp = 1;
+      mul(tmp, llmodpow(2, LU));
+      mul(tmp, llmodpow(2, RU));
+      mul(tmp, llmodpow(2, LD));
+      mul(tmp, llmodpow(2, RD));
+      add(ans, tmp);
+      tmp = llmodpow(2, LU) - 1;
+      mul(tmp, llmodpow(2, RD) - 1);
+      mul(tmp, llmodpow(2, RU));
+      mul(tmp, llmodpow(2, LD));
+      add(ans, tmp);
+      tmp = llmodpow(2, RU) - 1;
+      mul(tmp, llmodpow(2, LD) - 1);
+      mul(tmp, llmodpow(2, LU));
+      mul(tmp, llmodpow(2, RD));
+      add(ans, tmp);
+      tmp = llmodpow(2, LU) - 1;
+      mul(tmp, llmodpow(2, RU) - 1);
+      mul(tmp, llmodpow(2, LD) - 1);
+      mul(tmp, llmodpow(2, RD) - 1);
+      sub(ans, tmp);
+      bitL.add(y2, 1);
+   }
+   ans %= MOD;
+   if (ans < 0) ans += MOD; 
+   cout << ans << endl;
+   return 0;
+}
+```
 # 参考資料
 - [保坂さんのスライド](http://hos.ac/slides/20140319_bit.pdf)
 - [k 番目の値を高速に取り出せるデータ構造のまとめ - BIT上二分探索や平衡二分探索木など](https://qiita.com/drken/items/1b7e6e459c24a83bb7fd)
