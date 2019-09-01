@@ -78,10 +78,62 @@ int sum(int a, int b) {
    return ret;
 }
 ```
+- 以下, 大きいところで未確認.
+``` c++
+const int NMAX = 200010;
+// vector < vector<int> > bit(NMAX, vector<int>(NMAX));
+//int bit[NMAX][NMAX];
+template<class T> class BIT2 {
+
+      int N, M;
+      map<ipair, T> log;
+   public:
+      // x, y
+      void init(int W, int H, T a) {
+         N = H;
+         M = W;
+         // bit.resize(NMAX);
+         // for (int i = 0; i < NMAX; i++) bit[i].resize(NMAX);
+         // bit.assign(NMAX, vector<T>(NMAX, a));
+         // fill(bit[0], bit[M], a);
+      }
+
+      void add(int a, int b, T w) {
+         for (int x = a; x <= M; x += x & -x) {
+            for (int y = b; y <= N; y += y & -y) {
+               // bit[x][y] += w;
+               log[ipair(x, y)] += w;
+            }
+         }
+      }
+      // [1, a] x [1, b]
+      T sum(int a, int b) {
+         T ret = 0;
+         for (int x = a; x > 0; x -= x & -x) {
+            for (int y = b; y > 0; y -= y & -y) {
+               // ret += bit[x][y];
+               ret += log[ipair(x, y)];
+            }
+         }
+         return ret;
+      }
+
+      // [a1, a2] x [b1, b2]
+      T sum2(int a1, int a2, int b1, int b2) {
+         T ret = 0;
+         ret += sum(a2, b2);
+         ret -= sum(a2, b1 - 1);
+         ret -= sum(a1 - 1, b2);
+         ret += sum(a1 - 1, b1 - 1);
+         return ret;
+      }
+};
+```
 # 注意
 - 添字は1から!
 - それに伴って, 初期化時にSIZE = N + 1としている.
 - SIZEは2のべきにする必要はない.
+- 2次元BITクラスは大きいところで未確認.
 # 使用例
 ## [ARC033C](https://arc033.contest.atcoder.jp/tasks/arc033_3)
 - 1次元BITクラスを使用.
