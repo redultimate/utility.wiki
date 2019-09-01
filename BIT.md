@@ -222,7 +222,11 @@ int main() {
 }
 ```
 ## [ABC136F](https://atcoder.jp/contests/abc136/tasks/abc136_f)
-
+- 3つの要素からなる.
+- 座標圧縮, 2次元っぽいBIT, 包除原理.
+- 2次元っぽいBIT部分が難しかった. 普通の2次元BITだとデータの持ち方をmapなどで工夫したとしても間に合わない.(たとえば[この提出](https://atcoder.jp/contests/abc136/submissions/7168761))
+- 冷静にこの問題の制限を見てみると, x, yに重複がなかったりするので, 単に順番にupdateしていけばまさにBITの使いどころ.
+- すなわち, 左側のBITと右側のBITを持っておけば, あらかじめ全ての点は与えられるので, 順番に見ていけば2つのBITで2次元BITを表すことができる.
 ``` c++
 int main() {
    int N;
