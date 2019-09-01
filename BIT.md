@@ -36,7 +36,7 @@ template<class T> class BIT {
          return ret;
       }
 
-      // [a, b), 1-indexed
+      // [a, b], 1-indexed
       T sum(int a, int b) {
          return sum(b) - sum(a - 1);
       }
