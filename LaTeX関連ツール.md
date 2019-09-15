@@ -5,3 +5,6 @@
 ### [Overleaf](https://www.overleaf.com/)
 - オンラインのLaTeXエディター.
 - 面倒な環境構築不要.
+
+### [TablesGenerator](https://www.tablesgenerator.com/latex_tables)
+- コピペやcsvインポートでlatexのtableを作成.
