@@ -56,6 +56,12 @@
 - [kinematics](kinematics)
 - [ROOTを使った解析フレームワーク](ROOTを使った解析フレームワーク)
 
+## Python
+
+## Julia
+
+## Rust
+
 ## UNIX
 - [UNIXチートシート](UNIXチートシート)
 ## vim
