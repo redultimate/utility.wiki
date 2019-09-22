@@ -3,6 +3,7 @@
 ```
 pyenv versions
 ```
+##
 - 今いる場所だけ環境を変える
 ```
 pyenv local 環境名
