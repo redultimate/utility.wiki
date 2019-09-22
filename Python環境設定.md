@@ -23,3 +23,6 @@ pyenv global 環境名
 ```
 
 ## conda
+
+## 注意
+- [condaとpip混ぜるな危険](http://onoz000.hatenablog.com/entry/2018/02/11/142347)
