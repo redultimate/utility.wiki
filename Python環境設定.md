@@ -3,7 +3,14 @@
 ```
 pyenv versions
 ```
-##
+- 例えば出力は
+```
+  system
+  3.6.4
+* 3.6.5 (set by /Users/m_nakao/Documents/QC2019/.python-version)
+  anaconda3-2.4.1
+  anaconda3-2.4.1/envs/py36
+```
 - 今いる場所だけ環境を変える
 ```
 pyenv local 環境名
