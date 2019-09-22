@@ -57,7 +57,7 @@
 - [ROOTを使った解析フレームワーク](ROOTを使った解析フレームワーク)
 
 ## Python
-
+- [Python環境設定](Python環境設定)
 ## Julia
 
 ## Rust
