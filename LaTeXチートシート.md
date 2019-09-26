@@ -1,6 +1,6 @@
 ### latexdiff
 - 差分ファイルを作る(校正用)
-```
+``` sh
 latexdiff old.tex new.tex > diff.tex
 ```
 - subfileがある場合
