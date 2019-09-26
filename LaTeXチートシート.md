@@ -3,7 +3,7 @@
 ```
 latexdiff old.tex new.tex > diff.tex
 ```
-- subfileがある場合
+- subfileがある場合 \\
 inputは対応していないので, importなどを使っている場合には全てinputに書き換える.
 ``` sh 
 latexdiff --flatten old.tex new.tex > diff.tex
