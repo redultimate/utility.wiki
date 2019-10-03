@@ -30,3 +30,10 @@ hist->Write();
 ...
 out->Close();
 ```
+- 出力をテキストで保存する
+``` c++
+ofstream fout
+fout.open("out.txt")
+fout << output << endl;
+fout.close();
+```
