@@ -23,3 +23,8 @@ TString safeName(TString name){
 ``` c++
 c1->cd(1)->SetRightMargin(0.1);
 ```
+
+- TEfficiencyで軸をTH1っぽく使うには下を挟む.
+``` c++
+->GetPaintedGraph()
+```
