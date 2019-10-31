@@ -30,7 +30,8 @@ hist->Write();
 ...
 out->Close();
 ```
-- 出力をテキストで保存する
+- 出力をテキストで保存する.
+    - なお, ios::appで追記モード.
 ``` c++
 ofstream fout
 fout.open("out.txt")
