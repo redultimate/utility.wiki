@@ -24,7 +24,7 @@ TString safeName(TString name){
 c1->cd(1)->SetRightMargin(0.1);
 ```
 
-- TEfficiencyで軸をTH1っぽく使うにはpadをupdateした後に下を挟むと, TH1として使える.
+- TEfficiencyで軸をTH1っぽく使うにはpadをupdateした後に下を挟む.
 ``` c++
 ->GetPaintedGraph()
 ```
