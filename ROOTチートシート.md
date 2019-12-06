@@ -28,3 +28,8 @@ c1->cd(1)->SetRightMargin(0.1);
 ``` c++
 ->GetPaintedGraph()
 ```
+
+- pvalueとsigmaの変換
+```
+RooStats::PValueToSignificance()
+```
