@@ -30,6 +30,6 @@ c1->cd(1)->SetRightMargin(0.1);
 ```
 
 - pvalueとsigmaの変換
-```
+``` c++
 RooStats::PValueToSignificance()
 ```
