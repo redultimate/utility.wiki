@@ -21,6 +21,10 @@ pyenv local 環境名
 ```
 pyenv global 環境名
 ```
+### 新しい環境を作る
+``` 
+pyenv install 3.6.0
+```
 
 ## conda
 
