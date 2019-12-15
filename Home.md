@@ -58,6 +58,7 @@
 
 ## Python
 - [Python環境設定](Python環境設定)
+- [python用のレポジトリ](https://github.com/redultimate/python_template)
 ## Julia
 
 ## Rust
