@@ -1,11 +1,5 @@
 # Contents
-## c++
-- [c++チートシート](c++チートシート)
-- [STLチートシート](STLチートシート)
-- [計算用関数](計算用関数)
-- [データ構造とアルゴリズムの参考文献](データ構造とアルゴリズムの参考文献)
-- [競技プログラミングメモ](https://bitbucket.org/ult_nakao/pro_con/wiki/%E3%82%B3%E3%83%84%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#markdown-header-)
-
+## データ構造とアルゴリズム
 ### データ構造
 - [スタックとキュー](https://bitbucket.org/ult_nakao/pro_con/wiki/%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E3%81%A8%E3%82%AD%E3%83%A5%E3%83%BC)
 - [ヒープ](https://bitbucket.org/ult_nakao/pro_con/wiki/%E3%83%92%E3%83%BC%E3%83%97)
@@ -44,6 +38,13 @@
     - [最長増加部分列](最長増加部分列)
     - 最長共通部分列
     - [桁DP](桁DP)
+
+## c++
+- [c++チートシート](c++チートシート)
+- [STLチートシート](STLチートシート)
+- [計算用関数](計算用関数)
+- [データ構造とアルゴリズムの参考文献](データ構造とアルゴリズムの参考文献)
+- [競技プログラミングメモ](https://bitbucket.org/ult_nakao/pro_con/wiki/%E3%82%B3%E3%83%84%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81#markdown-header-)
 
 ## CERN ROOT
 - [ROOTチートシート](ROOTチートシート)
