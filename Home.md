@@ -62,6 +62,7 @@
 - [python用のレポジトリ](https://github.com/redultimate/python_template)
 ## Julia
 - [Juliaチートシート](Juliaチートシート)
+- [Julia競プロ](Julia競プロ)
 
 ## Rust
 
