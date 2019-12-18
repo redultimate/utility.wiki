@@ -13,3 +13,7 @@
 ```
 sudo ln -fs /Applications/Julia-1.3.app/Contents/Resources/julia/bin/julia /usr/local/bin/julia
 ```
+- 起動時のセットアップは以下に作成.
+```
+~/.julia/config/startup.jl
+```
