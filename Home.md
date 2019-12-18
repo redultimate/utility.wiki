@@ -65,6 +65,7 @@
 - [Julia競プロ](Julia競プロ)
 
 ## Rust
+- [Rustチートシート](Rustチートシート)
 
 ## UNIX
 - [UNIXチートシート](UNIXチートシート)
