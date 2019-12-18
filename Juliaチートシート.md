@@ -18,5 +18,11 @@ sudo ln -fs /Applications/Julia-1.3.app/Contents/Resources/julia/bin/julia /usr/
 ~/.julia/config/startup.jl
 ```
 
-### 競プロ用
+## コマンド
+- マクロの実行
 
+### REPL(インタラクティブモード)
+- 詳細は[こちら](https://docs.julialang.org/en/v1/stdlib/REPL/)
+- シェルモード: ;とタイプ.
+- ヘルプモード: ?とタイプ.
+- パッケージマネージャモード: ]とタイプ.
