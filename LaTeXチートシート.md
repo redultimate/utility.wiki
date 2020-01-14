@@ -11,6 +11,7 @@ latexdiff --flatten old.tex new.tex > diff.tex
 ```
 flattenオプションによってinputで入っているファイルを展開してdiffに入れることができる.
 
+-- なお, subfileがある場合に上で失敗する時は章の数も大したことないはずなので手動で各章ごとのdiffを作ってしまえばいい.
 ### hyperref
 - hyperlinkを埋め込む
     - パッケージ: hyperref
