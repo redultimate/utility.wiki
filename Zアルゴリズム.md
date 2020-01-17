@@ -6,9 +6,53 @@
 - O(文字列の長さ)
 
 # 実装例
-
+``` c++
+A[0] = S.size();
+int i = 1, j = 0;
+while (i < S.size()) {
+   while (i + j < S.size() && S[j] == S[i + j]) ++j;
+   A[i] = j;
+   if (j == 0) { ++i; continue;}
+   int k = 1;
+   while (i + k < S.size() && k + A[k] < j) A[i + k] = A[k], ++k;
+   i += k; 
+   j -= k;
+}
+```
 # 注意
 # 使用例
+
+``` c++
+int main() {
+   int N;
+   string T;
+   cin >> N >> T;
+   int A[N];
+   int ans = 0;
+   for (int a = 0; a < N; a++) {
+      string S = T.substr(a, N - a);
+      memset(A, 0, sizeof(A));
+      A[0] = S.size();
+      int i = 1, j = 0;
+      while (i < S.size()) {
+         while (i + j < S.size() && S[j] == S[i + j]) ++j;
+         A[i] = j;
+         if (j == 0) { ++i; continue;}
+         int k = 1;
+         while (i + k < S.size() && k + A[k] < j) A[i + k] = A[k], ++k;
+         i += k; 
+         j -= k;
+      }                                                                                                                                                                                                                                                                                                                  
+      for (int b = 0; b < N; b++) {
+         if (A[b] <= b) chmax(ans, A[b]);
+      }
+   }
+   cout << ans << endl;
+   return 0;
+}
+```
+
+
 # 参考資料
 - [文字列の頭良い感じの線形アルゴリズムたち３](https://snuke.hatenablog.com/entry/2014/12/03/214243)
 - [Z-algorithm詳解と具体例](https://sen-comp.hatenablog.com/entry/2020/01/16/174230)
