@@ -21,7 +21,9 @@ while (i < S.size()) {
 ```
 # 注意
 # 使用例
-
+## [ABC141 E](https://atcoder.jp/contests/abc141/tasks/abc141_e)
+- 共通最大接頭辞(オーバーラップなし).
+- Zアルゴリズムをループで使ってO(N^2).
 ``` c++
 int main() {
    int N;
@@ -51,8 +53,6 @@ int main() {
    return 0;
 }
 ```
-
-
 # 参考資料
 - [文字列の頭良い感じの線形アルゴリズムたち３](https://snuke.hatenablog.com/entry/2014/12/03/214243)
 - [Z-algorithm詳解と具体例](https://sen-comp.hatenablog.com/entry/2020/01/16/174230)
