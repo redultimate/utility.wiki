@@ -9,6 +9,7 @@
 # 注意
 # 使用例
 
+## [第16回日本情報オリンピック 予選４](https://atcoder.jp/contests/joi2017yo/tasks/joi2017yo_d)
 ``` c++
 int a[100010];
 int len[100010];
