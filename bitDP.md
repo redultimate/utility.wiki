@@ -10,6 +10,15 @@
 # 使用例
 
 ## [第16回日本情報オリンピック 予選４](https://atcoder.jp/contests/joi2017yo/tasks/joi2017yo_d)
+- bitDPだけではなく累積和も使うという教育的良問.
+- bit周りメモ
+``` c++
+// iのj番目のbitが1ならtrue
+i & (1<<j)
+// i(j番目のbitは0)に対して, j番目のbitを1にする操作
+i + (1<<j)
+```
+
 ``` c++
 int a[100010];
 int len[100010];
