@@ -1,10 +1,51 @@
 # 概要
 - 集合をkeyにしたDP.
 - 順列の全てのパターンについて何か比較をしたい時, パターン同士で共通部分があったりする. 共通部分をいちいち計算し直さなくていいようにするDP.
-- N!をN2^NにするDP.
-
 # 計算量
+- N!をN2^NにするDP.
+- 階乗が出て来たらbitDPを疑うと良い.
 # 実装例
+- 集合をkeyとして扱うというアイディアが重要なので使用例を貯める.
 # 注意
 # 使用例
+
+``` c++
+int a[100010];
+int len[100010];
+int sum[21][100010];
+int dp[1<<20];
+
+int main() {
+   int N, M;
+   cin >> N >> M;
+   
+   for (int i = 0; i < N; i++) {
+      cin >> a[i];
+      a[i]--;
+      len[a[i]]++;
+      sum[a[i]][i + 1]++;
+   }
+   for (int i = 0; i < M; i++) {
+      for (int j = 0; j < N; j++) {
+         sum[i][j + 1] += sum[i][j];
+      }
+   }
+
+   for (int i = 0; i < (1<<M); i++) dp[i] = 999999999;
+   dp[0] = 0;
+   for (int i = 0; i < (1<<M); i++) {
+      int pos = 0;
+      for (int j = 0; j < M; j++) {
+         if (i & (1<<j)) pos += len[j];
+      }
+      for (int j = 0; j < M; j++) {
+         if (i & (1<<j)) continue;
+         dp[i + (1<<j)] = min(dp[i + (1<<j)], dp[i] + len[j] - (sum[j][pos + len[j]] - sum[j][pos]));
+      }
+   }
+   cout << dp[(1<<M) - 1] << endl;
+   return 0;
+}
+```
+
 # 参考資料
