@@ -8,6 +8,44 @@
 - 集合をkeyとして扱うというアイディアが重要なので使用例を貯める.
 # 注意
 # 使用例
+## [AOJ DPL_2_A](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DPL_2_A)
+- 巡回セールスマン問題(bitDPのもっとも典型)
+- すでに訪れた頂点集合(スタート地点0はまだ訪れていない)がS, 現在vにいる状態から残り全ての頂点を巡って頂点０に帰るようなパスの重みの総和の最小値をdp[S][v]と表す.
+- dpの遷移は, 現在いるvからSに含まれないuに一つずつ移動する場合を考えて, その時にそれぞれのuに対するdp[SUu][u]+cost[v][u]の中で最小になるものを取ってくる.
+- 全て訪れている状態から始める.
+``` c++
+int V, E;
+int cost[16][16];
+int dp[1<<15][16];
+int INF = 1000000;
+
+int main() {
+   cin >> V >> E;
+
+   int s, t, d;
+   fill(cost[0], cost[V], -1);
+   for (int i = 0; i < E; i++) {
+      cin >> s >> t >> d;
+      cost[s][t] = d;
+   }
+
+   fill(dp[0], dp[1<<V], INF);
+   dp[(1<<V) - 1][0] = 0;
+   for (int S = (1<<V) - 2; S >= 0; S--) {
+      for (int v = 0; v < V; v++) {
+         for (int u = 0; u < V; u++) {
+            if (cost[v][u] == -1) continue;
+            if (S & (1<<u)) continue;
+            dp[S][v] = min(dp[S][v], dp[S + (1<<u)][u] + cost[v][u]);
+         }
+      }
+   }
+   int ans = dp[0][0];
+   if (ans == INF) cout << "-1" << endl;
+   else cout << ans << endl;
+   return 0;
+}
+```
 
 ## [第16回日本情報オリンピック 予選４](https://atcoder.jp/contests/joi2017yo/tasks/joi2017yo_d)
 - bitDPだけではなく累積和も使うという教育的良問.
