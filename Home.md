@@ -66,7 +66,8 @@
 
 ## Python
 - [Python環境設定](Python環境設定)
-- [python用のレポジトリ](https://github.com/redultimate/python_template)
+- [Python用のレポジトリ](https://github.com/redultimate/python_template)
+- [Python General](Python General)
 ## Julia
 - [Juliaチートシート](Juliaチートシート)
 - [Julia競プロ](Julia競プロ)
