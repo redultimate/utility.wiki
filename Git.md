@@ -16,7 +16,9 @@ git init
 #何かファイルをadd&commit
 git add ファイル名
 git commit "Initial commit"
+#remote branchとして設定
 git remote add origin https://github.com/アカウント名/レポジトリ名
+#localのファイルをアップロード
 git push -u origin master
 ```
 
