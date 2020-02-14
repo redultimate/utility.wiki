@@ -2,19 +2,8 @@
 - [データ構造とアルゴリズム](データ構造とアルゴリズム)
 - [c++](c++)
 - [CERN ROOT](ROOT)
+- [Python](Python)
 - [docker](docker)
-
-
-## CERN ROOT
-- [ROOTチートシート](ROOTチートシート)
-- [ROOTスタイル](ROOTスタイル)
-- [ヒストグラム](ヒストグラム)
-- [グラフ](グラフ)
-- [ファイルI/O](ファイルIO)
-- [乱数生成](乱数生成)
-- [フィッティング用関数](フィッテング用関数)
-- [kinematics](kinematics)
-- [ROOTを使った解析フレームワーク](ROOTを使った解析フレームワーク)
 
 ## Python
 - [Python環境設定](Python環境設定)
