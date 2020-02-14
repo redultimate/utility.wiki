@@ -6,10 +6,19 @@ git commit -m 'comment'
 git push
 ```
 
-### すでにあるプロジェクトをgitの管理下に置きたい
-1. a
-
-2. a
+### すでにあるプロジェクトをgithubの管理下に置きたい
+1. github上で空のレポジトリを作成(readmeもつけない)
+2. localの管理下に置きたい場所にいく.
+3. localで以下を実行.
+```
+#スタート
+git init
+#何かファイルをadd&commit
+git add ファイル名
+git commit "Initial commit"
+git remote add origin https://github.com/アカウント名/レポジトリ名
+git push -u origin master
+```
 
 ## 参考文献
 - [GitHubでソースコードを追う時に便利なツール Source Graph](https://twitter.com/ok_mozy/status/1129510100580745217?s=12)
