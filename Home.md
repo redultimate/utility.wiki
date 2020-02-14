@@ -1,4 +1,5 @@
 # Contents
+## Topics
 - [Data structure and algorithm](データ構造とアルゴリズム)
 - [Finance](金融)
 - [Qunatum computer](量子コンピュータ)
@@ -16,6 +17,7 @@
 - [Julia](Julia)
 - [Shell script](ShellScript)
 - [English](English)
+
 ## Tools
 - [Git](Git)
 - [docker](docker)
