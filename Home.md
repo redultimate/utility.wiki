@@ -18,11 +18,9 @@
 ## LaTex
 - [LaTeXチートシート](LaTeXチートシート)
 - [LaTeX関連ツール](LaTeX関連ツール)
-## Quantum computing
 ## Git
 - [Gitチートシート](Gitチートシート)
 - [Gitリンク集](Gitリンク集)
-## docker
 ## シェルスクリプト
 - [シェルスクリプトチートシート](シェルスクリプトチートシート)
 ## 英語
