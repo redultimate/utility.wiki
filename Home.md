@@ -3,12 +3,9 @@
 - [c++](c++)
 - [CERN ROOT](ROOT)
 - [Python](Python)
+- [Julia](Julia)
 - [docker](docker)
 
-## Python
-- [Python環境設定](Python環境設定)
-- [Python用のレポジトリ](https://github.com/redultimate/python_template)
-- [PythonGeneral](PythonGeneral)
 ## Julia
 - [Juliaチートシート](Juliaチートシート)
 - [Julia競プロ](Julia競プロ)
