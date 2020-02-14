@@ -8,6 +8,7 @@
 - [c++](c++)
 - [CERN ROOT](ROOT)
 - [Python](Python)
+- [Rust](Rust)
 - [Julia](Julia)
 ## Tools
 - [Git](Git)
