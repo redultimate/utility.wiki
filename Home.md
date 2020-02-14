@@ -13,10 +13,8 @@
 ## Tools
 - [Git](Git)
 - [docker](docker)
+- [LaTeX](LaTeX)
 
-
-## Rust
-- [Rustチートシート](Rustチートシート)
 
 ## UNIX
 - [UNIXチートシート](UNIXチートシート)
