@@ -1,3 +1,3 @@
-- [Python環境設定](Python環境設定)
-- [Python用のレポジトリ](https://github.com/redultimate/python_template)
-- [PythonGeneral](PythonGeneral)
+- [環境設定](Python環境設定)
+- [テンプレートレポジトリ](https://github.com/redultimate/python_template)
+- [General](PythonGeneral)
