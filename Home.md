@@ -10,11 +10,13 @@
 - [Python](Python)
 - [Rust](Rust)
 - [Julia](Julia)
+- [Shell script](ShellScript)
 ## Tools
 - [Git](Git)
 - [docker](docker)
 - [LaTeX](LaTeX)
 - [vim](vim)
+- [UNIX](UNIX)
 
 
 ## UNIX
