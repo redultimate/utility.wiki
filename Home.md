@@ -1,10 +1,13 @@
 # Contents
 - [Data structure and algorithm](データ構造とアルゴリズム)
-- [Finance](Finance)
+- [Finance](金融)
 - [Qunatum computer](量子コンピュータ)
+
 ## Data science
 - [Preprocessing](前処理)
 - [Time series](時系列データ) 
+- [Models](モデル一覧)
+
 ## Languages
 - [c++](c++)
 - [CERN ROOT](ROOT)
