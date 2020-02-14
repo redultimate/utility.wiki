@@ -6,10 +6,6 @@
 - [Julia](Julia)
 - [docker](docker)
 
-## Julia
-- [Juliaチートシート](Juliaチートシート)
-- [Julia競プロ](Julia競プロ)
-
 ## Rust
 - [Rustチートシート](Rustチートシート)
 
