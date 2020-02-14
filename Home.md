@@ -9,6 +9,7 @@
 - [Time series](時系列データ) 
 - [Models](モデル一覧)
 - [Machine Learning in High Energy Physics](MLHEP)
+- [Contests](コンテストログ)
 
 ## Languages
 - [c++](c++)
