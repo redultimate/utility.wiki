@@ -5,6 +5,7 @@
 - [Python](Python)
 - [Julia](Julia)
 - [Finance](Finance)
+- [Qunatum computer](量子コンピュータ)
 - [docker](docker)
 
 ## Rust
