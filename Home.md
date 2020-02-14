@@ -1,12 +1,16 @@
 # Contents
 - [Data structure and algorithm](データ構造とアルゴリズム)
+- [Finance](Finance)
+- [Qunatum computer](量子コンピュータ)
+## Languages
 - [c++](c++)
 - [CERN ROOT](ROOT)
 - [Python](Python)
 - [Julia](Julia)
-- [Finance](Finance)
-- [Qunatum computer](量子コンピュータ)
+## Tools
+- [Git](Git)
 - [docker](docker)
+
 
 ## Rust
 - [Rustチートシート](Rustチートシート)
