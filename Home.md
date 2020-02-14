@@ -14,15 +14,13 @@
 - [Git](Git)
 - [docker](docker)
 - [LaTeX](LaTeX)
+- [vim](vim)
 
 
 ## UNIX
 - [UNIXチートシート](UNIXチートシート)
 ## vim
 - [vimチートシート](vimチートシート)
-## LaTex
-- [LaTeXチートシート](LaTeXチートシート)
-- [LaTeX関連ツール](LaTeX関連ツール)
 
 ## シェルスクリプト
 - [シェルスクリプトチートシート](シェルスクリプトチートシート)
