@@ -11,6 +11,7 @@
 - [Rust](Rust)
 - [Julia](Julia)
 - [Shell script](ShellScript)
+- [English](English)
 ## Tools
 - [Git](Git)
 - [docker](docker)
@@ -18,14 +19,6 @@
 - [vim](vim)
 - [UNIX](UNIX)
 
-
-## UNIX
-- [UNIXチートシート](UNIXチートシート)
-## vim
-- [vimチートシート](vimチートシート)
-
-## シェルスクリプト
-- [シェルスクリプトチートシート](シェルスクリプトチートシート)
 ## 英語
 - [論文書くときに使える英語ツール](論文書くときに使える英語ツール)
 ## その他
