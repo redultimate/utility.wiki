@@ -30,6 +30,7 @@
 - [LaTeX](LaTeX)
 - [vim](vim)
 - [UNIX](UNIX)
+- [BigQuery](BigQuery)
 
 ## Others
 - [面白いツール](面白いツール)
