@@ -18,7 +18,7 @@
 
 ## Languages
 - [c++](c++)
-- [CERN ROOT](ROOT)
+- [ROOT](ROOT)
 - [Python](Python)
 - [Rust](Rust)
 - [Julia](Julia)
