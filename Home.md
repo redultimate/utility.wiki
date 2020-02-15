@@ -5,10 +5,11 @@
 - [Qunatum computer](量子コンピュータ)
 
 ## Data science
+- [Contests](コンテストログ)
 - [Preprocessing](前処理)
 - [Machine Learning in High Energy Physics](MLHEP)
 - [Models](モデル一覧)
-- [Contests](コンテストログ)
+- [Pipelines](Pipelines)
 
 ### Data-wise techniques
 - [Time series](時系列データ) 
