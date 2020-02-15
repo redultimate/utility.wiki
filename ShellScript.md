@@ -1,3 +1,5 @@
+- [zshとbashの違い](https://qiita.com/umasoya/items/826d757a7d4353a1e259)
+    - macOSのアップデートに伴って
 - 実行権限を付与する
 ``` sh
 chmod +x hello.sh
