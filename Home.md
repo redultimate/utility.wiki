@@ -6,6 +6,7 @@
 
 ## Data science
 - [Contests](コンテストログ)
+- [General techniques](一般的なテクニック)
 - [Machine Learning in High Energy Physics](MLHEP)
 - [Metrics](評価指標)
 - [Preprocessing](前処理)
