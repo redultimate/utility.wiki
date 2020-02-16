@@ -6,8 +6,9 @@
 
 ## Data science
 - [Contests](コンテストログ)
-- [Preprocessing](前処理)
 - [Machine Learning in High Energy Physics](MLHEP)
+- [Metrics](評価指標)
+- [Preprocessing](前処理)
 - [Models](モデル一覧)
 - [Pipelines](Pipelines)
 
