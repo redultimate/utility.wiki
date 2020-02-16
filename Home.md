@@ -30,7 +30,7 @@
 
 ## Tools
 - [Git](Git)
-- [Docker](docker)
+- [Docker](Docker)
 - [LaTeX](LaTeX)
 - [vim](vim)
 - [UNIX](UNIX)
