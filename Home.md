@@ -30,10 +30,11 @@
 
 ## Tools
 - [Git](Git)
-- [docker](docker)
+- [Docker](docker)
 - [LaTeX](LaTeX)
 - [vim](vim)
 - [UNIX](UNIX)
+### ML tools
 - [BigQuery](BigQuery)
 
 ## Others
