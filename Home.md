@@ -4,6 +4,7 @@
 - [Finance](金融)
 - [Qunatum computer](量子コンピュータ)
 - [Machine Learning in High Energy Physics](MLHEP)
+- Success and Failure
 
 ## Data science
 - [Contests](コンテストログ)
