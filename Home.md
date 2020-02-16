@@ -9,6 +9,7 @@
 - [General techniques](一般的なテクニック)
 - [Machine Learning in High Energy Physics](MLHEP)
 - [Metrics](評価指標)
+- [Explanatory Data Analysis](EDA)
 - [Preprocessing](前処理)
 - [Models](モデル一覧)
 - [Pipelines](Pipelines)
