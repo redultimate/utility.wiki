@@ -15,9 +15,10 @@
 - [Models](モデル一覧)
 - [Pipelines](Pipelines)
 
-### Data-wise techniques
+### Data-wise topics
 - [Time series](時系列データ) 
 - [Vision](Vision)
+- [Natural language](自然言語)
 
 
 ## Languages
