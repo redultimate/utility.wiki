@@ -12,3 +12,6 @@
 ## ツール
 
 ## 参考文献
+- [Spotifyでの例](https://labs.spotify.com/2019/12/13/the-winding-road-to-better-machine-learning-infrastructure-through-tensorflow-extended-and-kubeflow/)
+    - 変遷とその理由がまとめてある. 理由が大事.
+    - my pipelineを作る参考にできそう.
