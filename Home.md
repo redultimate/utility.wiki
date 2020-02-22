@@ -43,6 +43,8 @@
 - [TensorFlow](TensorFlow)
 - [BigQuery](BigQuery)
 - [MatrixFlow](MatrixFlow)
+## Others 
+- [Job hunting tools](JobHunting)
 
 ## Others
 - [面白いツール](面白いツール)
