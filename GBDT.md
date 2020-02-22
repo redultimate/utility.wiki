@@ -25,6 +25,12 @@
     - カテゴリ変数の分割を最適化する工夫.
 - CatBoost
     - 特にカテゴリ変数の扱いを工夫.
+    - カテゴリ変数をtarget encodingしている.
+    - oblivious decision tree
+        - 各深さの分岐の条件式が全て同じ.
+        - モチベは?
+    - ordered boosting
+        - データ数が少ない場合に有効(らしい). なんで?
     - MLHEPにいた人たちが開発していると思われる.
 
 # 実装例 
