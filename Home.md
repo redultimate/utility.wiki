@@ -6,6 +6,7 @@
 - [Machine Learning](MachineLearning)
 - [Statistics](Statistics)
 - [Machine Learning in High Energy Physics](MLHEP)
+- [Management](Management)
 - Success and Failure
 
 ## Data science
