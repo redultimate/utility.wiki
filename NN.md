@@ -15,8 +15,7 @@
 - Chainer
 - TensorFlow
 
-# 使用例
-
+# 実装例
 ## keras
 - [こちら](https://github.com/ghmagazine/kagglebook/blob/master/ch04/ch04-04-run_nn.py)より.
 ``` python
@@ -90,6 +89,14 @@ print(f'logloss: {score:.4f}')
 # 予測
 pred = model.predict(test_x)
 
+```
+
+### テクニック
+- dropout
+- コールバック
+    - 学習時にミニバッチやエポックごとに指定した処理を走らせることができる.
+    - これにより, 可視化, アーリーストッピング, モデルの定期的な保存, 学習率のスケジューリングなどが可能.
+``` python
 # -----------------------------------
 # アーリーストッピング
 # -----------------------------------
@@ -105,6 +112,15 @@ history = model.fit(tr_x, tr_y,
                     verbose=1, validation_data=(va_x, va_y), callbacks=[early_stopping])
 pred = model.predict(test_x)
 ```
+- embedding layer
+    - 正の整数を密な数値ベクトルに変換する層.
+    - モデルの最初の層としてのみ設定できる.
+    - カテゴリ変数を入力とするときに.
+    - 二値でないカテゴリ変数は, label encoding→embedding layerを使うといい.
+    - 自然言語の場合には, Word2VecやGloveなどの学習済みのウェイトを使うこともできる.
+- batch normalization
+### ハイパーパラメータ
 
-### テクニック
-
+# コンペでの使用例
+- kaggle本の4.4.6
+- kaggle本の4.4.7
