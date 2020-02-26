@@ -1,6 +1,9 @@
 ## 画像認識モデル
 ### EfficientNet
-- []()
+- 2019年5月にGoogle Brainから発表された.
+- [原論文](https://arxiv.org/abs/1905.11946)と[著者によるTensorflow実装](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet)
+- [解説Qiita](https://qiita.com/omiita/items/83643f78baabfa210ab1)
+- [PyTorchによる実装](https://github.com/lukemelas/EfficientNet-PyTorch)
 
 ## テクニック
 - 富士通のコンペで使えたテクニック
