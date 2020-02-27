@@ -8,3 +8,6 @@
     - リンクが切れていたらOneDrive/ドキュメント/Physics/Reference/Experimental Techniques/Statistics/Vol2.pdf
 - [数理・計算の統計科学](https://ismrepo.ism.ac.jp/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=33867&item_no=1&page_id=13&block_id=21)
     - リンクが切れていたらOneDrive/ドキュメント/Physics/Reference/Experimental Techniques/Statistics/Vol3.pdf
+
+# 講義
+### [ペンシルベニア州立大学統計学科による統計学オンラインコース](https://online.stat.psu.edu/stat501/)
