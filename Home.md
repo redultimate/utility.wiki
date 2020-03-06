@@ -4,6 +4,7 @@
 - [Finance](金融)
 - [Qunatum computer](量子コンピュータ)
 - [Machine Learning](MachineLearning)
+- コンピュータ基礎
 - [Statistics](Statistics)
 - [Machine Learning in High Energy Physics](MLHEP)
 - [Management](Management)
