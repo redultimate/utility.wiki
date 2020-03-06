@@ -1,5 +1,6 @@
 ## テレワーク
 - [サイボウズでの例](https://cybozu-remotework.qloba.com/)
+    - もし切れてたら /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Management/cybozu-remotework.qloba.com_.png
 
 ## 製品の作り方
 ### MVP
