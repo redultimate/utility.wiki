@@ -1,4 +1,8 @@
-
+## 製品の作り方
+### MVP
+- [MVP（Minimum Viable Product）とは？実践するメリットと検証方法](https://uxmilk.jp/65654)
+    - MVP（実用最小限の製品： minimum viable product）
+    - 製品を提供する上で必要最小限の機能のみをもつ, もっともシンプルな製品.
 
 ## AIプロジェクト
 - [AI Project Management Anti Pattern](https://speakerdeck.com/yurfuwa/ai-project-management-anti-pattern?slide=3)
