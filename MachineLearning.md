@@ -7,6 +7,10 @@
 - マイクロソフトリサーチの研究者らによる， データサイエンス・機械学習の基礎となる数理的な側面を解説した教科書. 筆者が「今後40年間有益と思われる理論」をカバーしていると言っている通り， 最近話題のトピックにとらわれない， 高次元データの扱いを中心に解説（演習も有）.([twitterコメント](https://twitter.com/learn_learning3/status/1212972303325097985?s=12)).
 - リンクが切れていたらOneDrive/ドキュメント/Physics/Reference/Machine_Learning/ML_microsoft.pdf
 
+### PRML
+- [パターン認識と機械学習（PRML）の無料版と練習問題が試せる Jupyter Notebook](https://note.com/sangmin/n/n8ccacd35b9b1)
+- [Pythonによる実装](https://github.com/ctgk/PRML)
+
 ## まとめサイト
 ### [40+ Modern Tutorials Covering All Aspects of Machine Learning](https://www.datasciencecentral.com/profiles/blogs/40-tutorials-covering-all-aspects-of-machine-learning)
 - 機械学習・データサイエンス，深層学習などに関して，フリーで利用できる教科書，チートシート，スライド資料など40個近くをまとめたサイト. ハーバード大等の海外大学の教科書やGoogle等の企業による資料など様々. 有名な本でフリー利用可能だったことを知らないものもありそう. ([twitterコメント](https://twitter.com/learn_learning3/status/1229699560231952384?s=12))
