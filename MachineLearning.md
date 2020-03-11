@@ -1,7 +1,10 @@
 
 
 # 参考文献
-
+## 講義
+### [MIT 6.S191 Introduction to Deep Learning](http://introtodeeplearning.com/)
+- MITの深層学習に関する講義のサイトで，スライドやビデオ，コードが公開されている.
+- 発展的な内容やちょっと変わった内容の講義が多く，ロボット制御，Neural Rendering，ML×香りの講義まである. ([Twitterコメント](https://twitter.com/learn_learning3/status/1232955000692695040?s=12))
 ## 全般教科書
 ### [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book.pdf)
 - マイクロソフトリサーチの研究者らによる， データサイエンス・機械学習の基礎となる数理的な側面を解説した教科書. 筆者が「今後40年間有益と思われる理論」をカバーしていると言っている通り， 最近話題のトピックにとらわれない， 高次元データの扱いを中心に解説（演習も有）.([twitterコメント](https://twitter.com/learn_learning3/status/1212972303325097985?s=12)).
