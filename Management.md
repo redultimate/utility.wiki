@@ -10,3 +10,4 @@
 
 ## AIプロジェクト
 - [AI Project Management Anti Pattern](https://speakerdeck.com/yurfuwa/ai-project-management-anti-pattern?slide=3)
+- [データサイエンティストはどこまでエンジニアリングをすべきか？](https://developers.cyberagent.co.jp/blog/archives/25162/)
