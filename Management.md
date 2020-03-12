@@ -11,3 +11,6 @@
 ## AIプロジェクト
 - [AI Project Management Anti Pattern](https://speakerdeck.com/yurfuwa/ai-project-management-anti-pattern?slide=3)
 - [データサイエンティストはどこまでエンジニアリングをすべきか？](https://developers.cyberagent.co.jp/blog/archives/25162/)
+
+## スタートアップ
+- [15年以上存続した200社以上のシリコンバレー企業の特徴](https://twitter.com/knsmr/status/1232820742816796673)
