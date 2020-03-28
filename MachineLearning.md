@@ -20,6 +20,7 @@
 ## 理論
 ### 活性化関数
 - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
-
+### NNの普遍性定理
+- 必要な数学も含めた証明はこちら: /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/NN-universal-approximation-theorem-full.pdf
 ## (AIに関係する)プロジェクトマネージメント
 - [こちら](https://github.com/redultimate/utility/wiki/Management#ai%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
