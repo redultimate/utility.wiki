@@ -23,7 +23,7 @@
 - [Time series](時系列データ) 
 - [Vision](Vision)
 - [Natural language](自然言語)
-
+- [Reinforcement learning](強化学習)
 
 ## Languages
 - [c++](c++)
