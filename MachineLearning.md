@@ -2,27 +2,27 @@
 
 # 参考文献
 ## 講義
-### [MIT 6.S191 Introduction to Deep Learning](http://introtodeeplearning.com/)
-- MITの深層学習に関する講義のサイトで，スライドやビデオ，コードが公開されている.
-- 発展的な内容やちょっと変わった内容の講義が多く，ロボット制御，Neural Rendering，ML×香りの講義まである. ([Twitterコメント](https://twitter.com/learn_learning3/status/1232955000692695040?s=12))
+- [MIT 6.S191 Introduction to Deep Learning](http://introtodeeplearning.com/)
+    - MITの深層学習に関する講義のサイトで，スライドやビデオ，コードが公開されている.
+    - 発展的な内容やちょっと変わった内容の講義が多く，ロボット制御，Neural Rendering，ML×香りの講義まである. ([Twitterコメント](https://twitter.com/learn_learning3/status/1232955000692695040?s=12))
 ## 演習
 - [PFNのインターン選考課題](https://github.com/pfnet/intern-coding-tasks)
 ## 全般教科書
-### [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book.pdf)
-- マイクロソフトリサーチの研究者らによる， データサイエンス・機械学習の基礎となる数理的な側面を解説した教科書. 筆者が「今後40年間有益と思われる理論」をカバーしていると言っている通り， 最近話題のトピックにとらわれない， 高次元データの扱いを中心に解説（演習も有）.([twitterコメント](https://twitter.com/learn_learning3/status/1212972303325097985?s=12)).
-- リンクが切れていたらOneDrive/ドキュメント/Physics/Reference/Machine_Learning/ML_microsoft.pdf
+- [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book.pdf)
+    - マイクロソフトリサーチの研究者らによる， データサイエンス・機械学習の基礎となる数理的な側面を解説した教科書. 筆者が「今後40年間有益と思われる理論」をカバーしていると言っている通り， 最近話題のトピックにとらわれない， 高次元データの扱いを中心に解説（演習も有）.([twitterコメント](https://twitter.com/learn_learning3/status/1212972303325097985?s=12)).
+    - リンクが切れていたらOneDrive/ドキュメント/Physics/Reference/Machine_Learning/ML_microsoft.pdf
 
-### PRML
-- [パターン認識と機械学習（PRML）の無料版と練習問題が試せる Jupyter Notebook](https://note.com/sangmin/n/n8ccacd35b9b1)
-- [Pythonによる実装](https://github.com/ctgk/PRML)
+- PRML
+    - [パターン認識と機械学習（PRML）の無料版と練習問題が試せる Jupyter Notebook](https://note.com/sangmin/n/n8ccacd35b9b1)
+    - [Pythonによる実装](https://github.com/ctgk/PRML)
 
 ## まとめサイト
-### [40+ Modern Tutorials Covering All Aspects of Machine Learning](https://www.datasciencecentral.com/profiles/blogs/40-tutorials-covering-all-aspects-of-machine-learning)
-- 機械学習・データサイエンス，深層学習などに関して，フリーで利用できる教科書，チートシート，スライド資料など40個近くをまとめたサイト. ハーバード大等の海外大学の教科書やGoogle等の企業による資料など様々. 有名な本でフリー利用可能だったことを知らないものもありそう. ([twitterコメント](https://twitter.com/learn_learning3/status/1229699560231952384?s=12))
+- [40+ Modern Tutorials Covering All Aspects of Machine Learning](https://www.datasciencecentral.com/profiles/blogs/40-tutorials-covering-all-aspects-of-machine-learning)
+    - 機械学習・データサイエンス，深層学習などに関して，フリーで利用できる教科書，チートシート，スライド資料など40個近くをまとめたサイト. ハーバード大等の海外大学の教科書やGoogle等の企業による資料など様々. 有名な本でフリー利用可能だったことを知らないものもありそう. ([twitterコメント](https://twitter.com/learn_learning3/status/1229699560231952384?s=12))
 ## 理論
-### 活性化関数
-- [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
-### NNの普遍性定理
-- 必要な数学も含めた証明はこちら: /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/NN-universal-approximation-theorem-full.pdf
+- 活性化関数
+    - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
+- NNの普遍性定理
+    - 必要な数学も含めた証明はこちら: /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/NN-universal-approximation-theorem-full.pdf
 ## (AIに関係する)プロジェクトマネージメント
 - [こちら](https://github.com/redultimate/utility/wiki/Management#ai%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
