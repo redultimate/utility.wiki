@@ -31,3 +31,4 @@
 
 ## 記事
 - [「スマート」ガラスを用いた画像認識技術](https://engineer.fabcross.jp/archeive/190729_smart-glass.html)
+    - ガラスに光路を書いて数字識別.
