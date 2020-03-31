@@ -7,6 +7,7 @@
 - コンピュータ基礎
 - [Statistics](Statistics)
 - [Machine Learning in High Energy Physics](MLHEP)
+- [Competitive programming](競技プログラミング)
 - [Management](Management)
 - Success and Failure
 
