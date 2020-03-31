@@ -19,10 +19,15 @@
 ## まとめサイト
 - [40+ Modern Tutorials Covering All Aspects of Machine Learning](https://www.datasciencecentral.com/profiles/blogs/40-tutorials-covering-all-aspects-of-machine-learning)
     - 機械学習・データサイエンス，深層学習などに関して，フリーで利用できる教科書，チートシート，スライド資料など40個近くをまとめたサイト. ハーバード大等の海外大学の教科書やGoogle等の企業による資料など様々. 有名な本でフリー利用可能だったことを知らないものもありそう. ([twitterコメント](https://twitter.com/learn_learning3/status/1229699560231952384?s=12))
+
 ## 理論
 - 活性化関数
     - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
 - NNの普遍性定理
     - 必要な数学も含めた証明はこちら: /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/NN-universal-approximation-theorem-full.pdf
+
 ## (AIに関係する)プロジェクトマネージメント
 - [こちら](https://github.com/redultimate/utility/wiki/Management#ai%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
+
+## 記事
+- [「スマート」ガラスを用いた画像認識技術](https://engineer.fabcross.jp/archeive/190729_smart-glass.html)
