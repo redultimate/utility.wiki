@@ -8,6 +8,7 @@
 - [Statistics](Statistics)
 - [Machine Learning in High Energy Physics](MLHEP)
 - [Competitive programming](競技プログラミング)
+- [COVID19](COVID19)
 - [Management](Management)
 - Success and Failure
 
