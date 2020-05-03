@@ -36,3 +36,35 @@ fill(a[0], a[N], b); // a[N][M]の場合
 #include <cassert>
 ```
 ## bit演算
+- [参考](https://qiita.com/drken/items/7c6ff2aa4d8fce1c9361)
+- 使うか使わないかの全探索はbit全探索を使う.
+
+- Aを右へ1bit
+``` c++
+A >> 1
+```
+- Aを左へ1bit
+``` c++
+A << 1
+```
+- 1ll: long longでの1
+- bit全探索
+    - n個の要素からなる集合 {0,1,…,n−1} の部分集合をすべて調べ上げる手法.
+``` c++
+#include <iostream>
+
+using namespace std;
+
+int main() {
+   int D = 4;
+   cout << (1 << D) << endl; // 1をDだけ左にシフト = D番目のフラグが立っている
+   for (int mask = 0; mask < (1 << D); ++mask) {
+      cout << mask << endl;
+      for (int i = 0; i < D; ++i) {
+         cout << mask << "の" << i << "桁目: " << ((mask >> i) & 1) << endl;
+      }
+   }
+}
+
+```
+- 立っているbitの一番右の求め方
