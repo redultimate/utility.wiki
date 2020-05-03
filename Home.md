@@ -28,7 +28,7 @@
 - [Anomaly detection](異常検知)
 
 ## Languages
-- [c++](c++)
+- [c++](cpp)
 - [ROOT](ROOT)
 - [Python](Python)
 - [Rust](Rust)
