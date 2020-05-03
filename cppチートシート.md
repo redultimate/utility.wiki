@@ -36,7 +36,7 @@ fill(a[0], a[N], b); // a[N][M]の場合
 #include <cassert>
 ```
 ## bit演算
-- [参考](https://qiita.com/drken/items/7c6ff2aa4d8fce1c9361)
+- [ビット演算 (bit 演算) の使い方を総特集！ 〜 マスクビットから bit DP まで 〜](https://qiita.com/drken/items/7c6ff2aa4d8fce1c9361)
 - 使うか使わないかの全探索はbit全探索を使う.
 
 - Aを右へ1bit
