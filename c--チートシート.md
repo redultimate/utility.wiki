@@ -1,11 +1,11 @@
+[TOC]
+
 - charには順序がある
 - for文簡略化
 ``` c++
 for (auto& it : map) //下と同じ
 for (auto it = map.begin(); it != map.end(); it++)
 ```
-
-
 
 ## array
 ### 初期化
@@ -37,3 +37,4 @@ fill(a[0], a[N], b); // a[N][M]の場合
 #endif
 #include <cassert>
 ```
+## bit演算
