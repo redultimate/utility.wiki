@@ -9,3 +9,5 @@
     - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Experimental Techniques/Tools/Python/2016_Book_APrimerOnScientificProgramming.pdf
 - [The Python Workbook](https://link.springer.com/book/10.1007%2F978-3-319-14240-1)
     - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Experimental Techniques/Tools/Python/2014_Book_ThePythonWorkbook.pdf
+- [Data Structures and Algorithms with Python](https://link.springer.com/book/10.1007%2F978-3-319-13072-9)
+    - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Experimental Techniques/Tools/Python/2015_Book_DataStructuresAndAlgorithmsWit.pdf
