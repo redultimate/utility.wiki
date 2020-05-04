@@ -18,6 +18,8 @@
 
 - [Introduction to Deep Learning](https://link.springer.com/book/10.1007%2F978-3-319-73004-2)
     - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/2018_Book_IntroductionToDeepLearning.pdf
+- [An Introduction to Machine Learning](https://link.springer.com/book/10.1007%2F978-3-319-63913-0)
+    - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/2017_Book_AnIntroductionToMachineLearnin.pdf
 ## まとめサイト
 - [40+ Modern Tutorials Covering All Aspects of Machine Learning](https://www.datasciencecentral.com/profiles/blogs/40-tutorials-covering-all-aspects-of-machine-learning)
     - 機械学習・データサイエンス，深層学習などに関して，フリーで利用できる教科書，チートシート，スライド資料など40個近くをまとめたサイト. ハーバード大等の海外大学の教科書やGoogle等の企業による資料など様々. 有名な本でフリー利用可能だったことを知らないものもありそう. ([twitterコメント](https://twitter.com/learn_learning3/status/1229699560231952384?s=12))
