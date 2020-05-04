@@ -27,6 +27,7 @@
 - [Natural language](自然言語)
 - [Reinforcement learning](強化学習)
 - [Anomaly detection](異常検知)
+- [QA](QA)
 
 ## Languages
 - [c++](cpp)
