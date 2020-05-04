@@ -24,7 +24,7 @@
 ### Data-wise topics
 - [Time series](時系列データ) 
 - [Vision](Vision)
-- [Natural language](自然言語)
+- [Natural language processing](自然言語処理)
 - [Reinforcement learning](強化学習)
 - [Anomaly detection](異常検知)
 - [QA](QA)
