@@ -30,3 +30,4 @@ pyenv install 3.6.0
 
 ## 注意
 - [condaとpip混ぜるな危険](http://onoz000.hatenablog.com/entry/2018/02/11/142347)
+- [zsh環境でのエラー](https://ja.stackoverflow.com/questions/59764/zsh-%E7%92%B0%E5%A2%83%E3%81%A7-pyenv-global-3-7-4-%E3%81%AB%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%A6%E3%82%82%E5%8F%8D%E6%98%A0%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84)
