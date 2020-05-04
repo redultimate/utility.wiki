@@ -7,3 +7,5 @@
     - リンクが切れていたら, 自分のローカル(OneDrive/ドキュメント/Physics/TOOLS/Python)
 - [A Primer on Scientific Programming with Python](https://link.springer.com/book/10.1007%2F978-3-662-49887-3)
     - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Experimental Techniques/Tools/Python/2016_Book_APrimerOnScientificProgramming.pdf
+- [The Python Workbook](https://link.springer.com/book/10.1007%2F978-3-319-14240-1)
+    - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Experimental Techniques/Tools/Python/2014_Book_ThePythonWorkbook.pdf
