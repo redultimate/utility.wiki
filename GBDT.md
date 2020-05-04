@@ -33,6 +33,7 @@
     - ordered boosting
         - データ数が少ない場合に有効(らしい). なんで?
     - MLHEPにいた人たちが開発していると思われる.
+    - [catboostの推論の仕組みを理解する](https://note.com/y_katayama/n/n30feff33acd9)
 
 # 実装例 
 ## XGBoost
