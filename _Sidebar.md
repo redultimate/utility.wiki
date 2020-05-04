@@ -3,4 +3,4 @@
 - [STLチートシート](STLチートシート)
 - [UNIXチートシート](UNIXチートシート)
 - [vimチートシート](vimチートシート)
-- [LaTeXチートシート](LaTeXチートシート)
+- [Data structure and algorithm](データ構造とアルゴリズム)
