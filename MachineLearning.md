@@ -20,6 +20,9 @@
 - [40+ Modern Tutorials Covering All Aspects of Machine Learning](https://www.datasciencecentral.com/profiles/blogs/40-tutorials-covering-all-aspects-of-machine-learning)
     - 機械学習・データサイエンス，深層学習などに関して，フリーで利用できる教科書，チートシート，スライド資料など40個近くをまとめたサイト. ハーバード大等の海外大学の教科書やGoogle等の企業による資料など様々. 有名な本でフリー利用可能だったことを知らないものもありそう. ([twitterコメント](https://twitter.com/learn_learning3/status/1229699560231952384?s=12))
 
+## チートシート
+- [Machine learning cheat sheet](https://github.com/soulmachine/machine-learning-cheat-sheet)
+
 ## 理論
 - 活性化関数
     - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
