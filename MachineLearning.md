@@ -23,6 +23,9 @@
 ## チートシート
 - [Machine learning cheat sheet](https://github.com/soulmachine/machine-learning-cheat-sheet)
 
+## 視覚化して説明
+- [Interactive Tools for ML, DL and Math](https://github.com/Machine-Learning-Tokyo/Interactive_Tools)
+
 ## 理論
 - 活性化関数
     - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
