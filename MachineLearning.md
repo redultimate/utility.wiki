@@ -25,7 +25,15 @@
 
 ## 視覚化して説明
 - [Interactive Tools for ML, DL and Math](https://github.com/Machine-Learning-Tokyo/Interactive_Tools)
-
+    - [CNN Explainer](https://poloclub.github.io/cnn-explainer/)
+    - [Play with GANs in the Browser](https://poloclub.github.io/ganlab/)
+    - [ConvNet Playground](https://convnetplayground.fastforwardlabs.com/#/)
+    - [Distill: Exploring Neural Networks with Activation Atlases](https://distill.pub/2019/activation-atlas/)
+    - [A visual introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
+    - [Interactive Deep Learning Playground](https://playground.tensorflow.org/)
+    - [Initializing neural networks](https://www.deeplearning.ai/ai-notes/initialization/)
+    - [Embedding Projector](https://projector.tensorflow.org/)
+    - [Seeing Theory: Probability and Stats](https://seeing-theory.brown.edu/)
 ## 理論
 - 活性化関数
     - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
