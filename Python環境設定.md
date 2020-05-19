@@ -26,6 +26,12 @@ pyenv global 環境名
 pyenv install 3.6.0
 ```
 
+### pyenvのリストが更新されない or 新しい環境がinstallできない
+- pyenvが古い.
+```
+brew upgrade pyenv
+```
+
 ## conda
 
 ## 注意
