@@ -121,6 +121,10 @@ string s;
 sort(s.begin(), s.end());
 ```
 
+## math
+- ceil: 小数点以下切り上げ
+- floor: 小数点以下切り捨て
+
 ## ソート
 - arrayのソート
 
@@ -200,9 +204,6 @@ int main() {
 ```c++
 reverse(a, a + N);
 ```
-## math
-- ceil: 小数点以下切り上げ
-- floor: 小数点以下切り捨て
 ## assert
 ### 使い方
 - assertは引数で与えられた条件式が, 真であれば何もせず, 偽の時にはエラーメッセージを表示して停止する.
