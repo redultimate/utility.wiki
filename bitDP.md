@@ -98,5 +98,36 @@ int main() {
    return 0;
 }
 ```
+## [第1回PAST I問題](https://atcoder.jp/contests/past201912-open/tasks/past201912_i)
+- 典型的なbitDP
+```
+int main() {
+   int N, M;
+   cin >> N >> M;
+ 
+   ll dp[1050];
+   for (int i = 0; i < (1<<N); i++) dp[i] = INF;
+   dp[0] = 0;
+   string S;
+   ll C;
+   for (int m = 0; m < M; m++) {
+      cin >> S >> C;
+ 
+      int flg = 0;
+      for (int i = 0; i < N; i++) {
+         if (S[i] == 'Y') flg |= (1<<i);
+      }
+ 
+      for (int mask = 0; mask < (1<<N); mask++) {
+         chmin(dp[mask | flg], dp[mask] + C);
+      }
+   }
+ 
+   ll ans = dp[(1<<N) - 1];
+   if (ans == INF) ans = -1;
+   cout << ans << endl;
+   return 0;
+}
+```
 
 # 参考資料
