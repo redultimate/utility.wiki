@@ -1,25 +1,18 @@
 ## 目次
-- [その他テクニック](#その他テクニック)
 - [array](#array)
-- [assert](#assert)
-- [bit演算](#bit演算)
 - [vector](#vector)
 - [set](#set)
 - [multiset](#multiset)
 - [map](#map)
 - [multimap](#multimap)
 - [string](#string)
+- [math](#math)
 - [ソート](#ソート)
+- [bit演算](#bit演算)
+- [assert](#assert)
+- [その他テクニック](#その他テクニック)
 
 -------
-
-## その他テクニック
-- charには順序がある
-- for文簡略化
-``` c++
-for (auto& it : map) //下と同じ
-for (auto it = map.begin(); it != map.end(); it++)
-```
 
 ## array
 ### 初期化
@@ -39,65 +32,7 @@ fill(a[0], a[N], b); // a[N][M]の場合
 ==79077==ERROR: UndefinedBehaviorSanitizer: stack-overflow on address 0x7ffeea7ac4c8 (pc 0x000104c51067 bp 0x7ffeeafaf770 sp 0x7ffeea7ac0c0 T26485432)
 ```
 
-## assert
-### 使い方
-- assertは引数で与えられた条件式が, 真であれば何もせず, 偽の時にはエラーメッセージを表示して停止する.
-- 特定の条件下でのみ動くコードを想定している時に, それを明示的に示すことでわかりやすくなり, かつ条件を満たさない時に停止するのでdebugしやすく予期せぬ挙動を防ぎやすい.
-- ちなみに競技プログラミングでは, WAになった状況で, 特定の条件でassert(false)を入れておいて再提出した時にWAだけがREに変わったら「WAだったのはその条件の時のみだ」と結論づけられる. もしそうではなかったらもっと別の要因がある.
-- assertはテストなので, 本番では消したい(時間もかかるし). 一括で消すには次のようにすればいい:
-``` c++
-#ifndef NDEBUG
-#define NDEBUG
-#endif
-#include <cassert>
-```
-## bit演算
-- [ビット演算 (bit 演算) の使い方を総特集！ 〜 マスクビットから bit DP まで 〜](https://qiita.com/drken/items/7c6ff2aa4d8fce1c9361)
-- 使うか使わないかの全探索はbit全探索を使う.
-- Aを右へ1bit
-``` c++
-A >> 1
-```
-- Aを左へ1bit
-``` c++
-A << 1
-```
-- 1ll: long longでの1
-- bit全探索
-    - n個の要素からなる集合 {0,1,…,n−1} の部分集合をすべて調べ上げる手法.
-``` c++
-#include <iostream>
 
-using namespace std;
-
-int main() {
-   int D = 4;
-   cout << (1 << D) << endl; // 1をDだけ左にシフト = D番目のフラグが立っている
-   for (int mask = 0; mask < (1 << D); ++mask) {
-      cout << mask << endl;
-      for (int i = 0; i < D; ++i) {
-         cout << mask << "の" << i << "桁目: " << ((mask >> i) & 1) << endl;
-      }
-   }
-}
-
-```
-- 立っているbitの一番右の求め方
-```
-xの最も下の立っているビットは, x&-xで取り出せる.
-     x = 01011000
-    -x = 10101000
-x & -x = 00001000
-```
-- ORの使い方
-    - [ABC142E](https://atcoder.jp/contests/abc142/tasks/abc142_e)が教育的.
-``` c++
-// aをb[i]桁目だけ1にしたい場合
-int a = 0;
-for (int i = 0; i < N; i++) {
-    a |= (1<<(b[i] - 1));
-}
-```
 ## vector
 - ABC116Dでのsnukeコードがいろんな機能をフル活用してて勉強になった.
 - 宣言### 
@@ -264,4 +199,73 @@ int main() {
 - 逆順にする
 ```c++
 reverse(a, a + N);
+```
+## math
+- ceil: 小数点以下切り上げ
+- floor: 小数点以下切り捨て
+## assert
+### 使い方
+- assertは引数で与えられた条件式が, 真であれば何もせず, 偽の時にはエラーメッセージを表示して停止する.
+- 特定の条件下でのみ動くコードを想定している時に, それを明示的に示すことでわかりやすくなり, かつ条件を満たさない時に停止するのでdebugしやすく予期せぬ挙動を防ぎやすい.
+- ちなみに競技プログラミングでは, WAになった状況で, 特定の条件でassert(false)を入れておいて再提出した時にWAだけがREに変わったら「WAだったのはその条件の時のみだ」と結論づけられる. もしそうではなかったらもっと別の要因がある.
+- assertはテストなので, 本番では消したい(時間もかかるし). 一括で消すには次のようにすればいい:
+``` c++
+#ifndef NDEBUG
+#define NDEBUG
+#endif
+#include <cassert>
+```
+## bit演算
+- [ビット演算 (bit 演算) の使い方を総特集！ 〜 マスクビットから bit DP まで 〜](https://qiita.com/drken/items/7c6ff2aa4d8fce1c9361)
+- 使うか使わないかの全探索はbit全探索を使う.
+- Aを右へ1bit
+``` c++
+A >> 1
+```
+- Aを左へ1bit
+``` c++
+A << 1
+```
+- 1ll: long longでの1
+- bit全探索
+    - n個の要素からなる集合 {0,1,…,n−1} の部分集合をすべて調べ上げる手法.
+``` c++
+#include <iostream>
+
+using namespace std;
+
+int main() {
+   int D = 4;
+   cout << (1 << D) << endl; // 1をDだけ左にシフト = D番目のフラグが立っている
+   for (int mask = 0; mask < (1 << D); ++mask) {
+      cout << mask << endl;
+      for (int i = 0; i < D; ++i) {
+         cout << mask << "の" << i << "桁目: " << ((mask >> i) & 1) << endl;
+      }
+   }
+}
+
+```
+- 立っているbitの一番右の求め方
+```
+xの最も下の立っているビットは, x&-xで取り出せる.
+     x = 01011000
+    -x = 10101000
+x & -x = 00001000
+```
+- ORの使い方
+    - [ABC142E](https://atcoder.jp/contests/abc142/tasks/abc142_e)が教育的.
+``` c++
+// aをb[i]桁目だけ1にしたい場合
+int a = 0;
+for (int i = 0; i < N; i++) {
+    a |= (1<<(b[i] - 1));
+}
+```
+## その他テクニック
+- charには順序がある
+- for文簡略化
+``` c++
+for (auto& it : map) //下と同じ
+for (auto it = map.begin(); it != map.end(); it++)
 ```
