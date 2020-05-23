@@ -1,6 +1,8 @@
 ## 目次
 - [その他テクニック](#その他テクニック)
 - [array](#array)
+- [assert](#assert)
+- [bit演算](#bit演算)
 - [vector](#vector)
 
 -------
