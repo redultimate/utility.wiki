@@ -1,6 +1,6 @@
 ## 目次
-- [その他テクニック](https://github.com/redultimate/utility/wiki/cpp%E3%83%81%E3%83%BC%E3%83%88%E3%82%B7%E3%83%BC%E3%83%88#%E3%81%9D%E3%81%AE%E4%BB%96%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF)
-- [array](https://github.com/redultimate/utility/wiki/cpp%E3%83%81%E3%83%BC%E3%83%88%E3%82%B7%E3%83%BC%E3%83%88#array)
+- [その他テクニック](#その他テクニック)
+- [array](#array)
 - [vector](#vector)
 
 -------
