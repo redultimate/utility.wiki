@@ -131,3 +131,83 @@ v.erase(unique(v.begin(), v.end()), v.end());
 string s;
 sort(s.begin(), s.end());
 ```
+
+## ソート
+- arrayのソート
+
+``` c++
+#include<algorithm>
+
+using namespace std;
+
+int main() {
+   int N;
+   cin >> N;
+   int A[N];
+   for (int i = 0; i < N; i++) {
+      cin >> A[i];
+   }
+   sort(A, A + N);
+}
+```
+- vectorソート
+```c++
+sort(vec.begin(), vec.end());
+```
+- vector逆ソート(c++14から)
+```c++
+sort(vec.rbegin(), vec.rend());
+```
+- indexソート
+    - 部分的なsortをやる場合はpartial_sortを使う.
+    - 降順にするにはlessPair->morePairにする.
+    - ソート前のindexベースでソート後の位置が知りたい場合は後半のtableのようにする.
+
+``` c++
+#include<iostream>
+#include<algorithm>
+#include<vector>
+
+typedef std::pair<int, int> ipair;
+bool lessPair(const ipair& l, const ipair& r){return l.second < r.second;}
+bool morePair(const ipair& l, const ipair& r){return l.second > r.second;}
+
+int main() {
+
+   std::vector<int> x;
+   x.push_back(11);
+   x.push_back(7);
+   x.push_back(3);
+   x.push_back(4);
+   x.push_back(8);
+   
+   std::vector<ipair> y;
+   for(int i = 0; i < x.size(); i++) {
+      y.push_back(ipair(i, x[i]));
+   }
+
+   std::sort(y.begin(), y.end(), lessPair);
+   // std::partial_sort(y.begin(), y.begin()+2, y.end(), morePair);
+  
+   int table[x.size()];
+   int j = 0;
+   for (std::vector<ipair>::iterator it = y.begin(); it != y.end(); ++it) {
+      // sorted index
+      std::cout << it->first << " " << it->second << std::endl;
+      // before sort -> after sort
+      table[it->first] = j;
+      j++;
+   }
+   std::cout << "===========" << std::endl;
+   for (int i = 0; i < x.size(); i++) {
+      std::cout << table[i] << std::endl;
+   }
+   
+   return 0;
+}
+```
+
+- 逆順にする
+```c++
+reverse(a, a + N);
+```
