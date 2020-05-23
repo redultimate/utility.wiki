@@ -123,7 +123,7 @@ v.erase(unique(v.begin(), v.end()), v.end());
 ### 注意
 - デフォルトで, (0, 0)が入っているので要素数0が意味を持つ場合にはそれを弾く必要がある.
 
-# string
+## string
 - ソート
     - 普通にソートできる.
     - [使用例](https://atcoder.jp/contests/abc137/submissions/6916161)
