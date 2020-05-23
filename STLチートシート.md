@@ -4,6 +4,23 @@
 
 
 # vector
+- ABC116Dでのsnukeコードがいろんな機能をフル活用してて勉強になった.
+- 宣言### 
+``` c++
+vector<vector<int> > d(N);
+```
+- 最後の値をみる
+```c++
+vec.back();
+```
+- 最後の値を取り出す
+```c++
+vec.pop_back();
+```
+- 最後に値を付け加える.
+```c++
+vec1.insert(vec1.end(), vec2.begin(), vec2.end());
+```
 - 重複要素を削除する
     - [参考](https://qiita.com/ysk24ok/items/30ae72f4f1060b088588)
     - sortした上でuniqueを適用すると, 前の方はuniqueな要素が並び, 残りは共通要素が並ぶ. その上で共通要素部分を削除すればいい.
