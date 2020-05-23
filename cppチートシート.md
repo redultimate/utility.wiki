@@ -120,11 +120,59 @@ vec1.insert(vec1.end(), vec2.begin(), vec2.end());
 sort(v.begin(), v.end());
 v.erase(unique(v.begin(), v.end()), v.end());
 ```
+## set
+- 重複を許さない順序付き集合
+- 例えば[ここ](https://qiita.com/tell0120xxx/items/84b8750ba87cd2ab2633)を参照.
+
+## multiset
+- 重複を許す順序付き集合
+- insertすれば勝手に順序つきになってくれるので楽.
+- 値を検索したかったら, lower_bound, upper_boundも持っているので楽.
+- 動的に変わりうる集合でかつ重複がありうるものの, 最大最小に常にアクセスできるようにしておきたい場合に使える.
+- その他の詳細は[ここ](https://cpprefjp.github.io/reference/set/multiset.html)を参照.
 
 ## map
+- 要素数が多いが要素は疎の時に使える.
+- 検索にも使える.
+- iteratorを使える.
+- inputしながら何かを記録したいときに使える.
+- setとmapの違いについては[ここ](https://qiita.com/tell0120xxx/items/84b8750ba87cd2ab2633)を参照.
 
+``` c++
+#include<iostream>
+#include<cmath>
+#include<map>
+
+int main() {
+   long long int n, m;
+   std::cin >> n >> m;
+   long long int a[n];
+   long long int s[n+1];
+   s[0] = 0;
+   std::map<long long int, long long int> map;
+   map[0]++;
+   for (long long int i = 0; i < n; i++) {
+      std::cin >> a[i];
+      s[i + 1] = (s[i] + a[i]) % m;
+      map[s[i + 1]]++;
+      // std::cout << s[i + 1] << std::endl;
+   }
+   long long int ans = 0;
+   for (std::map<long long int, long long int>::iterator it = map.begin(); it != map.end(); ++it) {
+      // std::cout << it->first << " " << it->second << std::endl;
+      long long int tmp = it->second;
+      ans += tmp * (tmp - 1) / 2;
+   }
+   std::cout << ans << std::endl;
+   return 0;
+}
+```
 ### 注意
 - デフォルトで, (0, 0)が入っているので要素数0が意味を持つ場合にはそれを弾く必要がある.
+
+## multimap
+- mapに対して, 各キーに複数の値を入れられるようにしたもの.
+- [ここ](http://vivi.dyndns.org/tech/cpp/multimap.html)などを参照. まだ個人的には実践未投入.
 
 ## string
 - ソート
