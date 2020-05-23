@@ -1,6 +1,6 @@
 - [HOME](HOME)
 - [テンプレート](テンプレート)
-- [STLチートシート](STLチートシート)
+- [c++チートシート](cppチートシート)
 - [UNIXチートシート](UNIXチートシート)
 - [vimチートシート](vimチートシート)
 - [Data structure and algorithm](データ構造とアルゴリズム)
