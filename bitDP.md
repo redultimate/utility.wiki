@@ -100,6 +100,7 @@ int main() {
 ```
 ## [第1回PAST I問題](https://atcoder.jp/contests/past201912-open/tasks/past201912_i)
 - 典型的なbitDP
+- **mask | flg**という処理が鍵
 ```
 int main() {
    int N, M;
