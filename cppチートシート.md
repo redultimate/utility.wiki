@@ -4,6 +4,7 @@
 - [assert](#assert)
 - [bit演算](#bit演算)
 - [vector](#vector)
+- [ソート](#ソート)
 
 -------
 
