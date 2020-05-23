@@ -13,7 +13,51 @@
 - [その他テクニック](#その他テクニック)
 
 -------
+## その他テクニック
+- charには順序がある
+### for文簡略化
+``` c++
+for (auto& it : map) //下と同じ
+for (auto it = map.begin(); it != map.end(); it++)
+```
+### STLの型の使い分けについて
+- [ここ](https://qiita.com/h_hiro_/items/a83a8fd2391d4a3f0e1c)をまとめておく.
 
+### 型変換
+- int to string
+``` c++
+#include<string>
+to_string(N);
+
+```
+- char to int (ないっぽいので作ってしまう.)
+``` c++
+int ctoi(const char c){
+  switch(c){
+    case '0': return 0;
+    case '1': return 1;
+    case '2': return 2;
+    case '3': return 3;
+    case '4': return 4;
+    case '5': return 5;
+    case '6': return 6;
+    case '7': return 7;
+    case '8': return 8;
+    case '9': return 9;
+    default : return -1;
+  }
+}
+```
+- string to int (なぜか通常のstoiが動かないので)
+``` c++
+int mystoi(string s) {
+   int ans = 0;
+   for (int i = 0; i < s.size(); i++) {
+      ans += ctoi(s[i]) * pow(10, s.size() - i - 1);
+   }
+   return ans;
+}
+```
 ## array
 ### 初期化
 - 0に初期化するなら
@@ -262,11 +306,4 @@ int a = 0;
 for (int i = 0; i < N; i++) {
     a |= (1<<(b[i] - 1));
 }
-```
-## その他テクニック
-- charには順序がある
-- for文簡略化
-``` c++
-for (auto& it : map) //下と同じ
-for (auto it = map.begin(); it != map.end(); it++)
 ```
