@@ -157,12 +157,66 @@ int main() {
 - [ここ](http://vivi.dyndns.org/tech/cpp/multimap.html)などを参照. まだ個人的には実践未投入.
 
 ## string
-- ソート
-    - 普通にソートできる.
-    - [使用例](https://atcoder.jp/contests/abc137/submissions/6916161)
+### ソートや辞書順比較
+- 普通にsortが使える.
+- reverseで逆順にできる.
+- [使用例](https://atcoder.jp/contests/abc137/submissions/6916161)
 ``` c++
 string s;
 sort(s.begin(), s.end());
+```
+- 不等号で辞書順比較ができる.
+- 参考: [ABC082B](https://atcoder.jp/contests/abc082/tasks/abc082_b)
+``` c++
+#include<iostream>
+#include<string>
+#include<algorithm>
+
+using namespace std;
+
+int main() {
+   string s, t;
+   cin >> s >> t;
+   sort(s.begin(), s.end());
+   sort(t.begin(), t.end());
+   reverse(t.begin(), t.end());
+   if (s < t) cout << "Yes" << endl;
+   else cout << "No" << endl;
+   return 0;
+}
+
+```
+### substring
+``` c++
+#include<string>
+
+std::string S; // abcde
+S.substr(3); // de
+S.substr(2, 3); // cde
+```
+
+### 文字列置換
+- 普通の置換
+``` c++
+// #include <algorithm> // std::replace
+std::string s = "a-b-c";
+std::replace(s.begin(), s.end(), '-', '=');
+// s == "a=b=c"
+```
+- 全置換
+    - 普通の置換でやったら全置換されなかったので, 全置換用の関数を作った.
+    - 引数は全て無理やりstringにしなきゃいけないので要注意.
+``` c++
+std::string Replace(std::string String1, std::string String2, std::string String3) {
+   std::string::size_type  Pos( String1.find( String2 ) );
+
+   while( Pos != std::string::npos ) {
+      String1.replace( Pos, String2.length(), String3 );
+      Pos = String1.find( String2, Pos + String3.length() );
+   }
+
+   return String1;
+}
 ```
 
 ## math
