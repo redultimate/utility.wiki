@@ -1,6 +1,9 @@
 
 
 # 参考文献
+- [AI Explainabiligty 360](http://aix360.mybluemix.net)
+    - IBM Researchが公開した「説明可能AI」のtoolkit.
+    - [参考記事](https://venturebeat.com/2019/08/08/ibm-research-launches-explainable-ai-toolkit/)
 ## 講義
 - [MIT 6.S191 Introduction to Deep Learning](http://introtodeeplearning.com/)
     - MITの深層学習に関する講義のサイトで，スライドやビデオ，コードが公開されている.
