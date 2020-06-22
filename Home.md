@@ -10,6 +10,7 @@
 - [Machine Learning in High Energy Physics](MLHEP)
 - [COVID19](COVID19)
 - [Management](Management)
+- [Business](Business)
 - Success and Failure
 
 ## Data science
