@@ -20,6 +20,7 @@
 # ライブラリ
 - XGBoost
     - [XGBoost論文を丁寧に解説する](https://qiita.com/triwave33/items/aad60f25485a4595b5c8)
+    - [XGBoostの概要](https://kefism.hatenablog.com/entry/2017/06/11/182959)
 - LightGBM
     - XGBoostより高速で, 精度は同程度.
     - 決定木の分岐をヒストグラムベースにすることで, 各数値を見ずにすむ→高速化.
