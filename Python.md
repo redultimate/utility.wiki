@@ -3,6 +3,8 @@
 - [General](PythonGeneral)
 
 ## 未分類
+### matplotlib
+- [チートシート](https://github.com/rougier/matplotlib-cheatsheet)
 ### pygraphviz
 - [公式マニュアル](http://pygraphviz.github.io/documentation/pygraphviz-1.5/pygraphviz.pdf)
 
