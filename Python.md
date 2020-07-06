@@ -1,6 +1,7 @@
 - [環境設定](Python環境設定)
 - [テンプレートレポジトリ](https://github.com/redultimate/python_template)
 - [General](PythonGeneral)
+- [関数型プログラミング](https://docs.python.org/ja/3/howto/functional.html)
 
 ## 未分類
 ### matplotlib
