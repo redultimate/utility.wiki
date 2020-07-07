@@ -53,6 +53,7 @@
 - [Google Colaboratory](GoogleColaboratory)
 - [AutoML](AutoML)
 - [Amazon SageMaker](AmazonSageMaker)
+- [PyTorch](PyTorch)
 ## Others 
 - [Job hunting tools](JobHunting)
 - [Tools to improve your works](仕事効率化ツール)
