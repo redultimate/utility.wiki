@@ -4,6 +4,7 @@
 - [関数型プログラミング](https://docs.python.org/ja/3/howto/functional.html)
 
 ## 未分類
+- [いろいろなチートシート](https://startupsventurecapital.com/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5)
 ### matplotlib
 - [チートシート](https://github.com/rougier/matplotlib-cheatsheet)
 ### pygraphviz
