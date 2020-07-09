@@ -20,3 +20,6 @@
     - 削除初めの行で**mm**(=mというmarkをつける)
     - 削除終わりまでいく
     - 削除終わりの行で**d'm**(=今いるところから、mというmarkをつけたところに移動'して、削除dする)
+
+## 参考文献
+- [vim入門](https://dotinstall.com/lessons/basic_vim)
