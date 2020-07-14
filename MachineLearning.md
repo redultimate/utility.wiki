@@ -54,3 +54,4 @@
 ## 記事
 - [「スマート」ガラスを用いた画像認識技術](https://engineer.fabcross.jp/archeive/190729_smart-glass.html)
     - ガラスに光路を書いて数字識別.
+- [わずか5年でAIのすべてを変えたグーグルで起こっていたこと](https://courrier.jp/news/archives/75935/?ate_cookie=1594737884)
