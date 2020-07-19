@@ -52,6 +52,9 @@
 ## 面白い関連研究
 - [Deep Learning For Symbolic Mathematics](https://openreview.net/forum?id=S1eZYeHFDS)
     - 微分、積分、微分方程式などのシンボリックな数学方程式はNNで驚くほどの精度で解ける。方程式を木表現経由のポーランド記法で表し、Transformerを使ったseq2seqで教師あり学習する。MathematicaやMatlabを超える求解率を達成できる他、有効な解を一つだけでなく多く列挙できる([Twitterコメント](https://twitter.com/hillbig/status/1177367663133126657?s=12))
+- [Fast and Accurate Least-Mean-Squares Solvers](https://arxiv.org/abs/1906.04705)
+    - 最小二乗法を解くには共分散行列を求める必要がある。カラテオドリの定理を使えば、d次元入力の共分散行列はd^2+1点の重み付き入力の共分散行列で近似無（!）に表せ、これらは観測点数、次元数に比例する計算量で求められる。最小二乗法を使った多くの手法を劇的に高速化可能([Twitterコメント](https://twitter.com/hillbig/status/1175561508358479872?s=12))
+
 
 ## (AIに関係する)プロジェクトマネージメント
 - [こちら](https://github.com/redultimate/utility/wiki/Management#ai%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
