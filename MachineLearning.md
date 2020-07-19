@@ -43,6 +43,7 @@
     - [Initializing neural networks](https://www.deeplearning.ai/ai-notes/initialization/)
     - [Embedding Projector](https://projector.tensorflow.org/)
     - [Seeing Theory: Probability and Stats](https://seeing-theory.brown.edu/)
+- [可視化の逆引きソースコード一覧](https://www.data-to-viz.com)
 ## 理論
 - 活性化関数
     - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
