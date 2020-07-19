@@ -48,6 +48,11 @@
 - NNの普遍性定理
     - 必要な数学も含めた証明はこちら: /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/NN-universal-approximation-theorem-full.pdf
 - [Dropoutチートシート](https://github.com/p-geon/DropoutCheatSheet)
+
+## 面白い関連研究
+- [Deep Learning For Symbolic Mathematics](https://openreview.net/forum?id=S1eZYeHFDS)
+    - 微分、積分、微分方程式などのシンボリックな数学方程式はNNで驚くほどの精度で解ける。方程式を木表現経由のポーランド記法で表し、Transformerを使ったseq2seqで教師あり学習する。MathematicaやMatlabを超える求解率を達成できる他、有効な解を一つだけでなく多く列挙できる([Twitterコメント](https://twitter.com/hillbig/status/1177367663133126657?s=12))
+
 ## (AIに関係する)プロジェクトマネージメント
 - [こちら](https://github.com/redultimate/utility/wiki/Management#ai%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
 
