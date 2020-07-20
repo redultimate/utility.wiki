@@ -17,3 +17,4 @@
 - [Spotifyでの例](https://labs.spotify.com/2019/12/13/the-winding-road-to-better-machine-learning-infrastructure-through-tensorflow-extended-and-kubeflow/)
     - 変遷とその理由がまとめてある. 理由が大事.
     - my pipelineを作る参考にできそう.
+- [lgb,xgb,sklearnのCVインターフェース統一の例](https://twitter.com/zerebom_3/status/1180776904053276672?s=12)
