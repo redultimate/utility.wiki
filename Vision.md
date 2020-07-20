@@ -12,3 +12,4 @@
 - [arXivTimes/datasets](https://github.com/arXivTimes/arXivTimes/tree/master/datasets#vision)に全てまとまっている.
 
 ## 参考文献
+- [Microsoftの画像処理のDeepLearningのサンプルリポジトリ](https://github.com/microsoft/computervision-recipes)
