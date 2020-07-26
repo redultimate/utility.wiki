@@ -12,7 +12,7 @@
 - [Management](Management)
 - [Business](Business)
 - [Project development](Project-development)
-- Success and Failure
+- [Success and Failure](Success-and-Failure)
 
 ## Data science
 - [Contests](コンテストログ)
