@@ -1,0 +1,1 @@
+- [Jupyter NotebookでDSするなら再現性を確保するためにこれだけはやってくれ！](https://arxiv.org/pdf/1810.08055.pdf)
