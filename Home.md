@@ -47,6 +47,7 @@
 - [vim](vim)
 - [UNIX](UNIX)
 ### ML tools
+- [Jupyter](Jupyter)
 - [TensorFlow](TensorFlow)
 - [BigQuery](BigQuery)
 - [MatrixFlow](MatrixFlow)
