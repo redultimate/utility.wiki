@@ -7,3 +7,4 @@
 - [フィッティング用関数](フィッテング用関数)
 - [kinematics](kinematics)
 - [ROOTを使った解析フレームワーク](ROOTを使った解析フレームワーク)
+- [PythonでRooFit](https://arxiv.org/abs/1910.13429)
