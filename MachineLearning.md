@@ -5,6 +5,7 @@
     - IBM Researchが公開した「説明可能AI」のtoolkit.
     - [参考記事](https://venturebeat.com/2019/08/08/ibm-research-launches-explainable-ai-toolkit/)
 - [深層距離学習](https://qiita.com/daisukelab/items/5f9ec189959eaf1ef211#annex-追加検証)
+- [データサイエンス、データ分析、機械学習関連の本](https://qiita.com/aokikenichi/items/ae4df263f591e47528a6)
 ## 講義
 - [MIT 6.S191 Introduction to Deep Learning](http://introtodeeplearning.com/)
     - MITの深層学習に関する講義のサイトで，スライドやビデオ，コードが公開されている.
