@@ -26,6 +26,9 @@
     - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/2018_Book_IntroductionToDeepLearning.pdf
 - [An Introduction to Machine Learning](https://link.springer.com/book/10.1007%2F978-3-319-63913-0)
     - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/2017_Book_AnIntroductionToMachineLearnin.pdf
+- [Causal Inference: What If](https://cdn1.sph.harvard.edu/wp-content/uploads/sites/1268/2019/10/ci_hernanrobins_23oct19.pdf)
+    - ハーバード大による因果推論の教科書の完成版ドラフトが公開. 310ページの大著で，特にヘルス分野，社会科学のデータ分析に役立つ知見が非常に多く載っている. ([Twitterコメント](https://twitter.com/learn_learning3/status/1187235804306792453?s=12))
+    - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Machine_Learning/ci_hernanrobins_23oct19.pdf
 ## まとめサイト
 - [40+ Modern Tutorials Covering All Aspects of Machine Learning](https://www.datasciencecentral.com/profiles/blogs/40-tutorials-covering-all-aspects-of-machine-learning)
     - 機械学習・データサイエンス，深層学習などに関して，フリーで利用できる教科書，チートシート，スライド資料など40個近くをまとめたサイト. ハーバード大等の海外大学の教科書やGoogle等の企業による資料など様々. 有名な本でフリー利用可能だったことを知らないものもありそう. ([twitterコメント](https://twitter.com/learn_learning3/status/1229699560231952384?s=12))
