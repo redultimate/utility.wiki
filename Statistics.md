@@ -11,3 +11,7 @@
 
 # 講義
 ### [ペンシルベニア州立大学統計学科による統計学オンラインコース](https://online.stat.psu.edu/stat501/)
+
+# その他
+- 統計検定
+    - [エキスパート](https://www.toukei-kentei.jp/about/grade12-13/)
