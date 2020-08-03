@@ -49,6 +49,8 @@
     - [Embedding Projector](https://projector.tensorflow.org/)
     - [Seeing Theory: Probability and Stats](https://seeing-theory.brown.edu/)
 - [可視化の逆引きソースコード一覧](https://www.data-to-viz.com)
+- [Streamlit](https://github.com/streamlit/streamlit)
+    - ちょっとのコード機械学習モデルのデモを作れるフレームワーク. ぐりぐり動かせる. 300行くらいでYOLOv3のアプリを作ってるデモもある. ([Twitterコメント](https://twitter.com/sakueji/status/1196978551016214528?s=12))
 ## 理論
 - 活性化関数
     - [新しい活性化関数mishについて](https://ai-scholar.tech/treatise/mish-ai-374/)
