@@ -23,7 +23,7 @@
 - [Models](モデル一覧)
 - [Pipelines](Pipelines)
 - [Data sources](データ一覧)
-- [Visualization]
+- [[Visualization]]
 ### Data-wise topics
 - [Time series](時系列データ) 
 - [Vision](Vision)
