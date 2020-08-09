@@ -57,3 +57,4 @@ int main() {
 - [文字列の頭良い感じの線形アルゴリズムたち３](https://snuke.hatenablog.com/entry/2014/12/03/214243)
 - [Z-algorithm詳解と具体例](https://sen-comp.hatenablog.com/entry/2020/01/16/174230)
 - [その他の文字列アルゴリズム](https://www.hamayanhamayan.com/entry/2017/03/25/005452)
+- [【図解】線形時間の文字列アルゴリズム「Z algorithm」をイラストとアニメーションでかみ砕く](https://qiita.com/Pro_ktmr/items/16904c9570aa0953bf05)
