@@ -1,7 +1,7 @@
 # Union-Find Tree
 ## 参考
 - 蟻本p.81
-
+- [Union Findの計算量の話](https://hcpc-hokudai.github.io/archive/structure_union_find_001.pdf)
 
 ## 概要
 - グループ分けを管理するデータ構造.
