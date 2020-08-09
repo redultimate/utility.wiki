@@ -11,6 +11,7 @@
 - [公式マニュアル](http://pygraphviz.github.io/documentation/pygraphviz-1.5/pygraphviz.pdf)
 
 ## 参考文献
+- [Pythonで実装されたこの世の全てのアルゴリズム](https://github.com/TheAlgorithms/Python)
 - [プログラミング演習 Python 2019](https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/245698)
     - リンクが切れていたら, 自分のローカル(OneDrive/ドキュメント/Physics/TOOLS/Python)
 - [A Primer on Scientific Programming with Python](https://link.springer.com/book/10.1007%2F978-3-662-49887-3)
