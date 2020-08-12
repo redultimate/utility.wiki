@@ -13,3 +13,4 @@
 
 ## 参考文献
 - [Microsoftの画像処理のDeepLearningのサンプルリポジトリ](https://github.com/microsoft/computervision-recipes)
+- [画像の中の文字を見つけるのって今どんな感じなの？まとめてみたんご](https://qiita.com/yoyoyo_/items/96098354a1c0af18450d)
