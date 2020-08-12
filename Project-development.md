@@ -16,5 +16,7 @@
 ## モデル設計
 ## エラー設計
 ## システム設計
+## コードレビュー
+- [コードの健全性: 礼儀正しいレビュー == 役立つレビュー](https://developers-jp.googleblog.com/2019/12/respectful-reviews.html)
 ## その他
 ## 参考文献
