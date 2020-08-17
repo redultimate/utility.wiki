@@ -8,3 +8,4 @@
 - [kinematics](kinematics)
 - [ROOTを使った解析フレームワーク](ROOTを使った解析フレームワーク)
 - [PythonでRooFit](https://arxiv.org/abs/1910.13429)
+- [uproot: Python/NumpyベースでROOTファイルを読み書きするライブラリ](https://qiita.com/catopy/items/5e0d8f42e59127c199c4)
