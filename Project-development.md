@@ -18,5 +18,6 @@
 ## システム設計
 ## コードレビュー
 - [コードの健全性: 礼儀正しいレビュー == 役立つレビュー](https://developers-jp.googleblog.com/2019/12/respectful-reviews.html)
+- [notebookのレビューに使えるツール](https://towardsdatascience.com/introducing-reviewnb-visual-diff-for-jupyter-notebooks-6797e6dfa20c)
 ## その他
 ## 参考文献
