@@ -74,3 +74,4 @@
 - [わずか5年でAIのすべてを変えたグーグルで起こっていたこと](https://courrier.jp/news/archives/75935/?ate_cookie=1594737884)
 - [Google Research: Looking Back at 2019, and Forward to 2020 and Beyond](https://ai.googleblog.com/2020/01/google-research-looking-back-at-2019.html)
 - [TOP AI & MACHINE LEARNING RESEARCH PAPERS FROM 2019](https://www.topbots.com/top-ml-research-papers-2019/)
+- [機械学習の説明可能性（解釈性）という迷宮](https://tjo.hatenablog.com/entry/2019/12/19/190000)
