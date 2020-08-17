@@ -9,6 +9,8 @@
 - [チートシート](https://github.com/rougier/matplotlib-cheatsheet)
 ### pygraphviz
 - [公式マニュアル](http://pygraphviz.github.io/documentation/pygraphviz-1.5/pygraphviz.pdf)
+### jupyter
+- [JupyterLab GPU Dashboards](https://github.com/rapidsai/jupyterlab-nvdashboard)
 
 ## 参考文献
 - [Pythonで実装されたこの世の全てのアルゴリズム](https://github.com/TheAlgorithms/Python)
