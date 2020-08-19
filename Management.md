@@ -24,6 +24,9 @@
 - [データサイエンティストはどこまでエンジニアリングをすべきか？](https://developers.cyberagent.co.jp/blog/archives/25162/)
 - [エムスリーにおけるAI・機械学習チームの立ち上げと機械学習プロダクト開発](https://speakerdeck.com/nishiba/m3-ai-team)
 
+## エンジニアチーム
+- [同じチームにいて最高に心強かったエンジニアの特徴をまとめてみた](https://qiita.com/jofuku/items/6420097fd5ff4c44c24d?utm_content=buffere5659&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+
 ## スタートアップ
 - [15年以上存続した200社以上のシリコンバレー企業の特徴](https://twitter.com/knsmr/status/1232820742816796673)
 
