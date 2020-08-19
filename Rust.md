@@ -21,4 +21,5 @@ InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault
 
 ## 参考文献
 - [プログラミング言語Rustのススメ](https://qiita.com/elipmoc101/items/3c8b6d8332a9019e578c)
+- [Rustを読み書きできるようになるための公式の問題集](https://github.com/rust-lang/rustlings)
 
