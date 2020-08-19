@@ -29,6 +29,7 @@
 
 ## スタートアップ
 - [15年以上存続した200社以上のシリコンバレー企業の特徴](https://twitter.com/knsmr/status/1232820742816796673)
+- [総務省「ベンチャー経営の手引き」](https://www.soumu.go.jp/main_content/000170365.pdf)
 
 ## ワークショップ
 - [ワークショップデザイン・ファシリテーションの失敗学：これまでの失敗ケース10選](https://note.com/yuki_anzai/n/ne26dbb859bfd)
