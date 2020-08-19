@@ -1,6 +1,14 @@
 ## マネージメント一般
 - [Google's New Manager Training Slides](https://www.frankmireault.com/blog/googles-new-manager-training-slides)
     - Googleのマネジメント研修で使用されている資料. 課題を把握する能力(Cognitive Intelligence), 技術スキルに加えて、自身/チームの感情変化を把握してマネジメント活動に活かすスキル(Emotion Intelligence)が必要とされている.([Twitterコメント](https://twitter.com/icoxfog417/status/1191539133996384256?s=12))
+### 1年の目標設定に使えるtips
+- １年間で仕事に使える時間数（一日8時間×平日の日数246 = 年間約2000時間として計算）
+    - 5% = 100 時間 = 12.5 日 
+    - 10% = 200 時間 = 25 日
+    - 30% = 600 時間 = 75 日
+    - 50% = 1000 時間 = 125 日
+    - 80% = 1600 時間 = 200 日 
+
 ## テレワーク
 - [サイボウズでの例](https://cybozu-remotework.qloba.com/)
     - もし切れてたら /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Management/cybozu-remotework.qloba.com_.png
