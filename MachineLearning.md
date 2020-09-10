@@ -12,6 +12,7 @@
     - 発展的な内容やちょっと変わった内容の講義が多く，ロボット制御，Neural Rendering，ML×香りの講義まである. ([Twitterコメント](https://twitter.com/learn_learning3/status/1232955000692695040?s=12))
 - [機械学習概論～ディープラーニングGAN](https://www.atmarkit.co.jp/ait/articles/1910/03/news013.html#utm_term=share_sp)
 - [失敗から学ぶ機械学習応用](https://www.slideshare.net/HiroyukiMasuda1/ss-181844477)
+- [Deep Learning State of the Art (2020) | MIT Deep Learning Series](https://www.youtube.com/watch?v=0VH1Lim8gL8&app=desktop)
 ## 演習
 - [PFNのインターン選考課題](https://github.com/pfnet/intern-coding-tasks)
 ## 全般教科書
