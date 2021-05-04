@@ -15,3 +15,5 @@
 - [Introduction to Data Science](https://link.springer.com/book/10.1007%2F978-3-319-50017-1)のネットワークセクション
     - /Users/mitsutaka/OneDrive/ドキュメント/Physics/Reference/Data_science/2017_Book_IntroductionToDataScience.pdf
 - [エムスリーにおけるGraph Convolutional Networkを用いた推薦システムの仕組み](https://logmi.jp/tech/articles/321723)
+- [Understanding Convolutions on Graphs](https://drafts.distill.pub/ameya98/exploring-graph-nns/)
+    - Google researchの人が書いた、GCNの解説記事
